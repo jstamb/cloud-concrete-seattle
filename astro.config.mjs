@@ -6,7 +6,8 @@ export default defineConfig({
     react(),
   ],
   output: 'static',
-  site: 'https://cloudconcreteseattle.com',
+  site: 'https://www.cloudconcreteseattle.com',
+  trailingSlash: 'always',
   build: {
     assets: '_assets',
   },
