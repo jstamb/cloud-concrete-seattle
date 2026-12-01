@@ -312,6 +312,92 @@ export const FAQS: FAQ[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    title: "Concrete vs Asphalt Driveways in Seattle: Cost, Rain, and Lifespan",
+    slug: "concrete-vs-asphalt-driveway-seattle",
+    category: "Tips & Advice",
+    date: "November 28, 2026",
+    excerpt: "How Seattle homeowners can compare concrete and asphalt driveways using published cost ranges, lifespan, and what our rain actually does to each surface.",
+    content: `<p>Concrete and asphalt can both make a sound driveway in Seattle. The better choice is the one whose price, lifespan, and upkeep match how long you will keep the house. Drainage and the base under the slab matter more than the brand name on the truck.</p>
+    <h2>What do published prices show?</h2>
+    <p>Our own <a href="/blog/concrete-driveway-cost-seattle">2026 Seattle concrete driveway guide</a> puts professional installation at <strong>$12 to $22 per square foot</strong>. That range covers thickness, reinforcement, access, and finish. It is a concrete price, not an asphalt price.</p>
+    <p>National 2026 cost roundups commonly put asphalt installation in a band of about <strong>$5 to $13 per square foot</strong>, and national concrete figures are often lower than Seattle quotes. Those are national ranges, not a bid for your street. Asphalt prices also move with oil, so compare quotes taken in the same month. On a small drive, a contractor minimum can erase asphalt's per-foot advantage. On a drive over about 1,000 square feet, asphalt more often wins on day-one cost.</p>
+    <h2>How long does each surface last?</h2>
+    <p>A concrete driveway built for this climate should last <strong>30 to 50 years</strong> if the base, joints, and drainage are right, with sealing every few years. Published guides put asphalt at about <strong>15 to 30 years</strong> when it is sealcoated every 2 to 3 years and often overlaid once in mid-life. Sealcoat prices in those same guides run from well under $1 to about $2 per square foot. Treat that as a national upkeep figure, not a Seattle invoice.</p>
+    <p>Over 20 years, a cheaper asphalt install can cost as much as concrete once you add sealcoats and one overlay. If you will sell soon, the lower install price may still win. If you will stay, the longer concrete life usually matters more.</p>
+    <h2>What does Seattle rain change?</h2>
+    <p>Water in the base is what breaks driveways here, not the color of the surface. See our notes on <a href="/blog/concrete-solutions-seattle-rain">rain and drainage</a> and the <a href="/blog/what-is-concrete-flatwork-seattle">flatwork guide</a>. Both materials fail if the gravel base is thin, the soil is soft, or water sits under the slab.</p>
+    <p>Concrete in a freeze-thaw climate needs an air-entrained mix so freezing water has room to expand. Without that, the surface scales, especially if someone uses de-icer in the first winter. Asphalt flexes a little when the ground moves, which helps, but water that gets into an unsealed asphalt base still causes potholes.</p>
+    <p>Steep lots in <a href="/locations/queen-anne">Queen Anne</a> and <a href="/locations/magnolia">Magnolia</a> need the same two things either way: a compacted base and a slope that sends water off the drive. A rigid, reinforced concrete slab holds its shape on a grade when that base is right. Do not pick a surface and skip the drainage plan.</p>
+    <h2>When is concrete the better fit?</h2>
+    <ul>
+      <li>You want 30 or more years and less frequent maintenance.</li>
+      <li>You want a broom, <a href="/services/exposed-aggregate">exposed aggregate</a>, or <a href="/services/stamped-concrete">stamped</a> finish.</li>
+      <li>The drive is small, so an asphalt minimum may wipe out the savings.</li>
+      <li>You are already pouring a sidewalk, apron, or <a href="/services/concrete-steps">steps</a> in the same visit.</li>
+    </ul>
+    <h2>When is asphalt the better fit?</h2>
+    <ul>
+      <li>The area is large and the asphalt quote is several dollars per square foot cheaper.</li>
+      <li>You will sealcoat on a 2- to 3-year schedule.</li>
+      <li>You may sell before the overlay year.</li>
+    </ul>
+    <h2>What should you ask both crews?</h2>
+    <ol>
+      <li>How thick is the gravel base, and how is it compacted?</li>
+      <li>Where does rain go, and what is the slope?</li>
+      <li>How thick is the finished surface?</li>
+      <li>For concrete: what PSI and air entrainment do you use?</li>
+      <li>For asphalt: what is the compacted thickness, and when do you sealcoat?</li>
+      <li>What does the written warranty cover?</li>
+    </ol>
+    <p>Cloud Concrete of Seattle installs concrete driveways, not asphalt. If concrete is the right surface, we will say so after we see the grade and the base. <a href="/contact">Request a free estimate</a> or call <strong>(206) 495-0997</strong>. You can also read the <a href="/services/concrete-driveways">driveway service page</a> before you call.</p>`,
+    author: "Cloud Concrete Staff"
+  },
+  {
+    title: "Concrete Leveling Cost in Seattle: Mudjacking, Foam, or Replacement",
+    slug: "concrete-leveling-cost-seattle",
+    category: "Tips & Advice",
+    date: "November 28, 2026",
+    excerpt: "National 2026 price bands for mudjacking and foam lifting, and when a settled Seattle slab should be lifted instead of torn out.",
+    content: `<p>A settled driveway, patio, or garage slab can often be lifted. It should not be lifted if the concrete is broken into pieces or if water will wash the base out again. This page uses published national 2026 ranges so you can judge a quote. It is not a Cloud Concrete price list. A Seattle price depends on access, how far the slab dropped, and whether drainage has to be fixed first.</p>
+    <h2>What do national 2026 guides charge?</h2>
+    <p>Cost roundups that cite HomeAdvisor and Angi put a typical leveling job at about <strong>$661 to $1,874</strong>, with an average near <strong>$1,235</strong>. Per square foot, the same guides cluster like this:</p>
+    <ul>
+      <li><strong>Mudjacking</strong> (also called slabjacking): about <strong>$3 to $8</strong> per square foot. A cement slurry is pumped under the slab through larger holes.</li>
+      <li><strong>Polyurethane foam</strong>: about <strong>$5 to $25</strong> per square foot, often landing around <strong>$7 to $17</strong>. Holes are smaller. The foam cures in minutes to about an hour, so the slab can go back into use the same day.</li>
+      <li><strong>Job minimums</strong> are common, often a few hundred dollars. A small sidewalk section costs more per foot than a large patio.</li>
+    </ul>
+    <p>Foam costs more up front and is lighter, which matters next to a foundation. Mudjacking is usually the cheaper lift when the slab is sound. Neither number is a promise. The void under the slab, not the square footage alone, sets the material used.</p>
+    <h2>How does that compare with replacement?</h2>
+    <p>Our <a href="/blog/concrete-driveway-cost-seattle">Seattle driveway guide</a> puts a new concrete driveway at <strong>$12 to $22 per square foot</strong>. On a slab that is still one piece, lifting is often well under half the cost of a tear-out. On a whole driveway that needs a deep lift, foam prices can overlap replacement. Ask for both numbers before you choose.</p>
+    <h2>When is leveling a good fit in Seattle?</h2>
+    <p>Leveling fits when one section has dropped, the concrete is still intact, and the cause can be stopped. Typical cases:</p>
+    <ul>
+      <li>A garage floor or patio has a lip at a joint, but the panel is not shattered.</li>
+      <li>A walk has settled at one corner and is still a single slab.</li>
+      <li>A door scrapes because the slab in front of it sank.</li>
+    </ul>
+    <p>Seattle rain and our clay and glacial till are why slabs sink. Water carries fines out of a weak base. If that water path is still there, a lift will not hold. Fix the slope or the drain as part of the same job. Read the <a href="/blog/concrete-solutions-seattle-rain">rain guide</a> before you pay to lift a slab that sits in a puddle.</p>
+    <h2>When should you replace instead?</h2>
+    <ul>
+      <li>The slab is broken into separate pieces.</li>
+      <li>Roots have heaved it, and the roots are still there.</li>
+      <li>The surface is scaled, pitted, or too thin to bridge a void.</li>
+      <li>The base washed out and the next storm will do it again unless the drainage changes.</li>
+    </ul>
+    <p>A public sidewalk trip hazard is a right-of-way question. Check with SDOT before a private crew lifts a sidewalk in the planting strip or the street. Work on your own lot is a different job. Our <a href="/services/concrete-leveling">concrete leveling</a> and <a href="/services/concrete-repair">repair</a> pages describe what we do on private property.</p>
+    <h2>What should a leveling quote include?</h2>
+    <ol>
+      <li>The method: mudjacking or foam.</li>
+      <li>How far the slab will be lifted, and whether it will match the next panel.</li>
+      <li>Hole size and how the holes are patched.</li>
+      <li>Whether drainage is included, or excluded.</li>
+      <li>What happens if the slab cracks during the lift.</li>
+    </ol>
+    <p>We will not lift a slab that should be replaced, and we will not quote a national average as your price. <a href="/contact">Request a site visit</a> or call <strong>(206) 495-0997</strong>.</p>`,
+    author: "Cloud Concrete Staff"
+  },
+  {
     title: "How Much Does a Concrete Driveway Cost in Seattle? (2026 Price Guide)",
     slug: "concrete-driveway-cost-seattle",
     category: "Tips & Advice",
@@ -448,7 +534,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <li><strong>PNW-grade mix design</strong> — air-entrained concrete (typically 5,000+ PSI) to handle freeze-thaw cycles</li>
     </ol>
     <h2>How much does concrete flatwork cost in Seattle?</h2>
-    <p>In 2026, Seattle-area concrete flatwork generally runs $12–$22 per square foot for standard broom-finish installation, with decorative finishes like stamped or stained concrete pricing $18–$30+ per square foot. See our detailed <a href="/blog/concrete-driveway-cost-seattle">2025 Seattle concrete pricing guide</a> for a full breakdown.</p>
+    <p>In 2026, Seattle-area concrete flatwork generally runs $12–$22 per square foot for standard broom-finish installation, with decorative finishes like stamped or stained concrete pricing $18–$30+ per square foot. See our detailed <a href="/blog/concrete-driveway-cost-seattle">2026 Seattle concrete driveway price guide</a> for a full breakdown.</p>
     <h2>How long does flatwork last?</h2>
     <p>Properly installed concrete flatwork in Seattle should last 30–50 years with minimal maintenance. The biggest factors in longevity are subgrade compaction, drainage, and joint placement — not the concrete itself. Sealing every 3–5 years extends life and preserves appearance.</p>
     <h2>Get a Seattle flatwork estimate</h2>
@@ -518,4 +604,6 @@ export const BLOG_IMAGES: Record<string, string> = {
   'what-is-concrete-flatwork-seattle': '/images/concrete-100.jpeg',
   'how-to-choose-concrete-contractor-seattle': '/images/concrete-30.jpeg',
   'concrete-pool-deck-cost-seattle': '/images/concrete-45.jpeg',
+  'concrete-vs-asphalt-driveway-seattle': '/images/concrete-40.jpeg',
+  'concrete-leveling-cost-seattle': '/images/concrete-25.jpeg',
 };

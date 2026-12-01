@@ -7,6 +7,11 @@ interface Props {
 
 const { items } = Astro.props;
 
+const toAbs = (path: string) => {
+  const withSlash = path.endsWith('/') ? path : `${path}/`;
+  return `${DOMAIN}${withSlash}`;
+};
+
 const schema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -15,13 +20,13 @@ const schema = {
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": DOMAIN
+      "item": `${DOMAIN}/`
     },
     ...items.map((item, index) => ({
       "@type": "ListItem",
       "position": index + 2,
       "name": item.name,
-      "item": `${DOMAIN}${item.url}`
+      "item": toAbs(item.url)
     }))
   ]
 };

@@ -42,7 +42,7 @@ export const GET: APIRoute = async () => {
   // Blog categories
   const categories = Array.from(new Set(BLOG_POSTS.map(p => p.category)));
   const categoryPages = categories.map((category) => ({
-    url: `${baseUrl}/blog/category/${category.toLowerCase().replace(/&/g, '').replace(/\s+/g, '-').replace(/-+/g, '-')}`,
+    url: `${baseUrl}/blog/category/${category.toLowerCase().replace(/ /g, '-')}`,
     priority: '0.5',
     changefreq: 'weekly'
   }));
@@ -61,13 +61,16 @@ export const GET: APIRoute = async () => {
 
   const allPages = [...staticPages, ...servicePages, ...locationPages, ...blogPages, ...categoryPages, ...combinedPages];
 
+  // Live canonicals use a trailing slash. The old sitemap did not.
+  const slash = (url: string) => (url.endsWith('/') ? url : `${url}/`);
+
   // Escape ampersands for XML
   const escapeXml = (str: string) => str.replace(/&/g, '&amp;');
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${allPages.map(page => `  <url>
-    <loc>${escapeXml(page.url)}</loc>
+    <loc>${escapeXml(slash(page.url))}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>${page.changefreq}</changefreq>
     <priority>${page.priority}</priority>

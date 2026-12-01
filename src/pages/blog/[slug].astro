@@ -14,6 +14,11 @@ export function getStaticPaths() {
 
 const { post } = Astro.props;
 const imageUrl = BLOG_IMAGES[post.slug] || '/images/concrete-100.jpeg';
+const published = new Date(post.date);
+const datePublished = Number.isNaN(published.getTime())
+  ? post.date
+  : published.toISOString().slice(0, 10);
+const pageUrl = `${DOMAIN}/blog/${post.slug}/`;
 
 const title = post.title;
 const description = post.excerpt;
@@ -28,7 +33,8 @@ const description = post.excerpt;
     title={post.title}
     excerpt={post.excerpt}
     imageUrl={`${DOMAIN}${imageUrl}`}
-    datePublished="2024-01-01"
+    datePublished={datePublished}
+    pageUrl={pageUrl}
   />
 
   <div class="pb-32">
