@@ -44,7 +44,7 @@ The client was thrilled with the outcome. Here's what they said:
 
 ## Ready for Your Project?
 
-If you're looking for reliable concrete driveways seattle in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
+If you're looking for reliable [concrete driveways](/blog/concrete-driveway-cost-seattle) seattle in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
 
 ---
 
