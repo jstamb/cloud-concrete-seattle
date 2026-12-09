@@ -448,7 +448,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <li><strong>PNW-grade mix design</strong> — air-entrained concrete (typically 5,000+ PSI) to handle freeze-thaw cycles</li>
     </ol>
     <h2>How much does concrete flatwork cost in Seattle?</h2>
-    <p>In 2026, Seattle-area concrete flatwork generally runs $12–$22 per square foot for standard broom-finish installation, with decorative finishes like stamped or stained concrete pricing $18–$30+ per square foot. See our detailed <a href="/blog/concrete-driveway-cost-seattle">2025 Seattle concrete pricing guide</a> for a full breakdown.</p>
+    <p>In 2026, Seattle-area concrete flatwork generally runs $12–$22 per square foot for standard broom-finish installation, with decorative finishes like stamped or stained concrete pricing $18–$30+ per square foot. See our detailed <a href="/blog/concrete-driveway-cost-seattle">2026 Seattle concrete driveway cost guide</a> for a full breakdown.</p>
     <h2>How long does flatwork last?</h2>
     <p>Properly installed concrete flatwork in Seattle should last 30–50 years with minimal maintenance. The biggest factors in longevity are subgrade compaction, drainage, and joint placement — not the concrete itself. Sealing every 3–5 years extends life and preserves appearance.</p>
     <h2>Get a Seattle flatwork estimate</h2>
@@ -500,6 +500,66 @@ export const BLOG_POSTS: BlogPost[] = [
     <h2>Get a free pool deck estimate</h2>
     <p>Cloud Concrete of Seattle builds slip-resistant, drainage-engineered <a href="/services/pool-decks">pool decks</a> backed by a 10-year warranty. <a href="/contact">Request a free estimate</a> or call <strong>(206) 495-0997</strong>.</p>`,
     author: "Cloud Concrete Staff"
+  },
+  {
+    title: "How Often Should You Seal Concrete in Seattle?",
+    slug: "how-often-to-seal-concrete-seattle",
+    category: "Tips & Advice",
+    date: "December 09, 2026",
+    excerpt: "When to seal a Seattle driveway or patio, how film sealers differ from penetrating sealers, and a simple water test that tells you it is time.",
+    content: `<p>Seal concrete in Seattle before the wet season, not after the surface has already started to flake. NOAA's 1991-2020 climate normal for Seattle-Tacoma International Airport is <strong>39.34 inches</strong> of precipitation a year. That water sits in the pores of an unsealed slab, then expands when it freezes.</p>
+    <h2>How long should new concrete cure before sealing?</h2>
+    <p>We wait at least <strong>30 days</strong> after a new pour before we seal it. Sealer on green concrete can trap mix water and peel. If you just had a <a href="/services/concrete-driveways">driveway</a> or patio poured, put the sealing visit on the calendar for the following month, not the following weekend.</p>
+    <h2>How often do you reseal?</h2>
+    <p>It depends on the product, not on a single calendar rule. Makers of acrylic film-forming sealers commonly call for a recoat every 1 to 3 years. Penetrating silane-siloxane sealers are often rated for 5 to 10 years. Those ranges come from product guidance, not from a lab test of your slab. Seattle's long wet season can wear a film sealer faster than a dry climate, so do not wait for the label date if the surface already looks dull.</p>
+    <p>Source for those typical recoat windows: <a href="https://www.truesealcoating.com/post/how-long-does-concrete-sealer-last-a-homeowners-guide">How Long Does Concrete Sealer Last</a>. Rainfall source: <a href="https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&amp;stations=USW00024233&amp;format=pdf">NOAA 1991-2020 annual normals, Sea-Tac (USW00024233)</a>.</p>
+    <h2>How do you know the sealer has worn off?</h2>
+    <p>Sprinkle water on a dry section of the slab.</p>
+    <ul>
+      <li>If the water beads and sits on top, the sealer is still working.</li>
+      <li>If the concrete turns dark in a few seconds, the water is soaking in. It is time to reseal.</li>
+    </ul>
+    <p>Also reseal when a gloss finish has turned chalky, or when moss holds a damp film on a <a href="/services/stamped-concrete">stamped</a> patio. Do not seal over oil, dirt, or an old film that is peeling. That traps the stain and the next coat fails.</p>
+    <h2>What sealing does not fix</h2>
+    <p>Sealer is not a crack filler and it will not lift a sunken slab. If a section has dropped, or the surface is flaking across a wide area, repair or replace that section first, then seal the sound concrete around it. See <a href="/blog/repair-or-replace-cracked-seattle-driveway">repair or replace a cracked Seattle driveway</a> and our <a href="/services/concrete-sealing">concrete sealing</a> service.</p>
+    <h2>Get a sealing visit on the calendar</h2>
+    <p>Cloud Concrete of Seattle seals driveways, patios, and decorative slabs across Seattle. <a href="/contact">Request a free estimate</a> or call <strong>(206) 495-0997</strong>.</p>`,
+    author: "Cloud Concrete Staff"
+  },
+  {
+    title: "Repair or Replace a Cracked Seattle Driveway",
+    slug: "repair-or-replace-cracked-seattle-driveway",
+    category: "Tips & Advice",
+    date: "December 09, 2026",
+    excerpt: "How to tell a normal shrinkage crack from a driveway that needs leveling or a new pour, and why drainage decides which one lasts.",
+    content: `<p>A hairline crack in a Seattle driveway is often normal shrinkage. A slab that has sunk, rocks underfoot, or flakes across a wide area is not. The repair only lasts if you also stop the water that caused it.</p>
+    <h2>When a repair is enough</h2>
+    <ul>
+      <li>The crack is a hairline, and the two sides are still level.</li>
+      <li>The slab does not rock when you step on the edge.</li>
+      <li>The damage is in one spot, not across the whole driveway.</li>
+      <li>Water still drains off the slab instead of pooling in the crack.</li>
+    </ul>
+    <p>In that case we fill or route the crack, patch spalls with a freeze-thaw rated mortar, and seal the surface. A surface fill on a slab that is still moving will open again next winter. See our <a href="/services/concrete-repair">concrete repair</a> page for how we diagnose the cause before we patch.</p>
+    <h2>When to level or replace</h2>
+    <ul>
+      <li>One section has dropped and you can trip on the lip.</li>
+      <li>The slab rocks, or you can see a void under the edge.</li>
+      <li>The surface is flaking over a large area after freeze-thaw cycles.</li>
+      <li>The crack keeps growing after a previous fill.</li>
+    </ul>
+    <p>A sunken section can often be lifted with <a href="/services/concrete-leveling">concrete leveling</a> if the slab itself is still sound. A full tear-out is the right call when the concrete is breaking up, the base has washed out, or the slope sends water at the house. Replacement pricing for a new pour is in our <a href="/blog/concrete-driveway-cost-seattle">2026 driveway cost guide</a>.</p>
+    <h2>Fix the water before you fix the crack</h2>
+    <p>Seattle-Tacoma International Airport's 1991-2020 precipitation normal is 39.34 inches a year. Water that sits on a slab, or that runs under it from a downspout, is the usual reason a patch fails. Before we repair, we look for ponding, a low spot against the garage, and soil washed out at the edge. Then we seal the sound concrete so the next wet season does less damage. Read <a href="/blog/how-often-to-seal-concrete-seattle">how often to seal concrete in Seattle</a>.</p>
+    <h2>What to do this week</h2>
+    <ol>
+      <li>Mark every crack that has a height difference.</li>
+      <li>Watch the slab in the next rain. Note where water sits for more than a few minutes.</li>
+      <li>Do not smear hardware-store filler into a wet or moving crack. It will pop out.</li>
+      <li>Call for a site look before the crack reaches the garage slab.</li>
+    </ol>
+    <p>Cloud Concrete of Seattle repairs, levels, and replaces <a href="/services/concrete-driveways">driveways</a> across the city. <a href="/contact">Request a free estimate</a> or call <strong>(206) 495-0997</strong>.</p>`,
+    author: "Cloud Concrete Staff"
   }
 ];
 
@@ -518,4 +578,6 @@ export const BLOG_IMAGES: Record<string, string> = {
   'what-is-concrete-flatwork-seattle': '/images/concrete-100.jpeg',
   'how-to-choose-concrete-contractor-seattle': '/images/concrete-30.jpeg',
   'concrete-pool-deck-cost-seattle': '/images/concrete-45.jpeg',
+  'how-often-to-seal-concrete-seattle': '/images/concrete-12.jpeg',
+  'repair-or-replace-cracked-seattle-driveway': '/images/concrete-18.jpeg',
 };

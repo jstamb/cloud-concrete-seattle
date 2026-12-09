@@ -4,6 +4,7 @@ import LeadForm from '@/components/LeadForm';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema.astro';
 import ArticleSchema from '@/components/ArticleSchema.astro';
 import { BLOG_POSTS, BLOG_IMAGES, PHONE_NUMBER, DOMAIN } from '@/lib/constants';
+import { blogDateToIso } from '@/lib/dates';
 
 export function getStaticPaths() {
   return BLOG_POSTS.map((post) => ({
@@ -28,7 +29,7 @@ const description = post.excerpt;
     title={post.title}
     excerpt={post.excerpt}
     imageUrl={`${DOMAIN}${imageUrl}`}
-    datePublished="2024-01-01"
+    datePublished={blogDateToIso(post.date)}
   />
 
   <div class="pb-32">

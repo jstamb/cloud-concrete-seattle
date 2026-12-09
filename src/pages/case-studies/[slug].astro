@@ -12,11 +12,15 @@ export async function getStaticPaths() {
 
 const { study } = Astro.props;
 const { Content } = await study.render();
+// This slug has a top-3 GSC impression. Leave it indexable. The other
+// studies are template copy with placeholder results, so keep them out of the index.
+const noIndex = study.slug !== "concrete-driveways-seattle-case-study-results";
 ---
 
 <Layout 
   title={`${study.data.title} | Cloud Concrete of Seattle`}
   description={study.data.description}
+  noIndex={noIndex}
 >
   <article class="container mx-auto px-4 py-16 max-w-3xl">
     <nav class="mb-8">

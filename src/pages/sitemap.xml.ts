@@ -1,12 +1,15 @@
 import type { APIRoute } from 'astro';
 import { SERVICES, NEIGHBORHOODS, BLOG_POSTS, DOMAIN } from '@/lib/constants';
+import { blogDateToIso } from '@/lib/dates';
 
 export const GET: APIRoute = async () => {
   const baseUrl = DOMAIN;
-  const today = new Date().toISOString().split('T')[0];
+  const slash = (url: string) => (url.endsWith('/') ? url : `${url}/`);
+  const categorySlug = (category: string) => category.toLowerCase().replace(/ /g, '-');
 
-  // Static pages
-  const staticPages = [
+  type Page = { url: string; priority: string; changefreq: string; lastmod?: string };
+
+  const staticPages: Page[] = [
     { url: baseUrl, priority: '1.0', changefreq: 'weekly' },
     { url: `${baseUrl}/about`, priority: '0.8', changefreq: 'monthly' },
     { url: `${baseUrl}/contact`, priority: '0.9', changefreq: 'monthly' },
@@ -18,66 +21,75 @@ export const GET: APIRoute = async () => {
     { url: `${baseUrl}/blog`, priority: '0.8', changefreq: 'weekly' },
   ];
 
-  // Service pages
-  const servicePages = SERVICES.map((service) => ({
+  const servicePages: Page[] = SERVICES.map((service) => ({
     url: `${baseUrl}/services/${service.slug}`,
     priority: '0.8',
-    changefreq: 'weekly'
+    changefreq: 'weekly',
   }));
 
-  // Location pages
-  const locationPages = NEIGHBORHOODS.map((neighborhood) => ({
+  const locationPages: Page[] = NEIGHBORHOODS.map((neighborhood) => ({
     url: `${baseUrl}/locations/${neighborhood.slug}`,
     priority: '0.7',
-    changefreq: 'weekly'
+    changefreq: 'weekly',
   }));
 
-  // Blog posts
-  const blogPages = BLOG_POSTS.map((post) => ({
+  const blogPages: Page[] = BLOG_POSTS.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
     priority: '0.6',
-    changefreq: 'monthly'
+    changefreq: 'monthly',
+    lastmod: blogDateToIso(post.date) || undefined,
   }));
 
-  // Blog categories
-  const categories = Array.from(new Set(BLOG_POSTS.map(p => p.category)));
-  const categoryPages = categories.map((category) => ({
-    url: `${baseUrl}/blog/category/${category.toLowerCase().replace(/&/g, '').replace(/\s+/g, '-').replace(/-+/g, '-')}`,
+  const categories = Array.from(new Set(BLOG_POSTS.map((p) => p.category)));
+  const categoryPages: Page[] = categories.map((category) => ({
+    url: `${baseUrl}/blog/category/${categorySlug(category)}`,
     priority: '0.5',
-    changefreq: 'weekly'
+    changefreq: 'weekly',
   }));
 
-  // Service + Location combination pages (the programmatic SEO pages)
-  const combinedPages: { url: string; priority: string; changefreq: string }[] = [];
+  const combinedPages: Page[] = [];
   for (const service of SERVICES) {
     for (const neighborhood of NEIGHBORHOODS) {
       combinedPages.push({
         url: `${baseUrl}/${service.slug}-${neighborhood.slug}`,
         priority: '0.6',
-        changefreq: 'monthly'
+        changefreq: 'monthly',
       });
     }
   }
 
-  const allPages = [...staticPages, ...servicePages, ...locationPages, ...blogPages, ...categoryPages, ...combinedPages];
+  const allPages = [
+    ...staticPages,
+    ...servicePages,
+    ...locationPages,
+    ...blogPages,
+    ...categoryPages,
+    ...combinedPages,
+  ];
 
-  // Escape ampersands for XML
   const escapeXml = (str: string) => str.replace(/&/g, '&amp;');
+
+  const blocks = allPages.map((page) => {
+    const lines = [
+      '  <url>',
+      `    <loc>${escapeXml(slash(page.url))}</loc>`,
+    ];
+    if (page.lastmod) lines.push(`    <lastmod>${page.lastmod}</lastmod>`);
+    lines.push(`    <changefreq>${page.changefreq}</changefreq>`);
+    lines.push(`    <priority>${page.priority}</priority>`);
+    lines.push('  </url>');
+    return lines.join('\n');
+  });
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${allPages.map(page => `  <url>
-    <loc>${escapeXml(page.url)}</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>${page.changefreq}</changefreq>
-    <priority>${page.priority}</priority>
-  </url>`).join('\n')}
+${blocks.join('\n')}
 </urlset>`;
 
   return new Response(sitemap, {
     headers: {
       'Content-Type': 'application/xml',
-      'Cache-Control': 'public, max-age=3600'
-    }
+      'Cache-Control': 'public, max-age=3600',
+    },
   });
 };
