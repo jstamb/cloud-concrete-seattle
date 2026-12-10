@@ -312,6 +312,560 @@ export const FAQS: FAQ[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    title: "Top 6 Concrete Contractors in Seattle, WA (2026 Driveways, Patios & Slabs Guide)",
+    slug: "best-concrete-contractors-seattle",
+    category: "Seattle Local Guides",
+    date: "December 9, 2026",
+    dateISO: "2026-12-09",
+    excerpt: "Compare the top 6 concrete contractors in Seattle for 2026 driveways, patios, slabs, and decorative flatwork—including WA L&I verification, SDCI/SDOT permit rules, PNW 4,000 PSI specs, and local pricing.",
+    author: "Cloud Concrete Staff",
+    listItems: [
+      {
+        position: 1,
+        name: "Cloud Concrete of Seattle",
+        description: "Best overall for Seattle residential driveways, patios, stamped and exposed aggregate finishes, and slope-ready drainage grading backed by a 10-year structural warranty.",
+        url: "https://www.cloudconcreteseattle.com/contact"
+      },
+      {
+        position: 2,
+        name: "Portal Seattle Concrete",
+        description: "Established Seattle residential flatwork operator handling standard driveways, patios, and neighborhood walkways."
+      },
+      {
+        position: 3,
+        name: "SEA Concrete Contractors Seattle",
+        description: "Greater Seattle flatwork and foundation contractor serving residential slabs, driveways, and structural pours."
+      },
+      {
+        position: 4,
+        name: "Graypaw Concrete Contractors",
+        description: "King County residential driveway, patio, and walkway contractor with traditional on-site estimating."
+      },
+      {
+        position: 5,
+        name: "Ocampo Concrete General Contractor, LLC",
+        description: "Local Seattle concrete and masonry contractor focused on neighborhood residential flatwork and steps."
+      },
+      {
+        position: 6,
+        name: "Eagle Rock Concrete",
+        description: "Seattle-area decorative concrete and retaining wall contractor specializing in custom outdoor hardscapes."
+      }
+    ],
+    faqs: [
+      {
+        question: "How much does a concrete driveway cost in Seattle in 2026?",
+        answer: "In 2026, installed concrete driveways in Seattle typically cost $13 to $24 per square foot for broom-finish or exposed aggregate work, and $18 to $30+ per square foot for stamped or integrally colored finishes. Final pricing depends on tear-out, excavation depth, Grade 60 rebar spacing, drainage channels, and slope complexity."
+      },
+      {
+        question: "Do I need a permit to replace a concrete driveway or sidewalk in Seattle?",
+        answer: "Replacing flatwork strictly on private property often does not require a permit unless it triggers grading, drainage, or Environmentally Critical Areas (ECA) thresholds. However, any work in the public right-of-way—including sidewalks, driveway aprons, and curb cuts—requires an SDOT Street Use permit and SDCI zoning compliance."
+      },
+      {
+        question: "How do I verify a Seattle concrete contractor's license and bond?",
+        answer: "Every Washington concrete contractor must hold an active registration, surety bond, and liability insurance with the Washington State Department of Labor & Industries. Homeowners can verify status, bond amount, and workers' compensation coverage directly on the official L&I Verify portal (secure.lni.wa.gov/verify)."
+      },
+      {
+        question: "Should Seattle concrete driveways use rebar or wire mesh?",
+        answer: "For Seattle driveways built over glacial till or marine clay, Grade 60 deformed steel rebar (typically #4 bars on a grid) provides far greater structural load transfer and crack control than 6x6 welded wire mesh, which is best reserved for light pedestrian walkways and small garden slabs."
+      },
+      {
+        question: "What is the best concrete finish for Seattle's rainy climate?",
+        answer: "Medium broom finishes and exposed aggregate finishes offer the highest natural slip resistance during Seattle's 9-month wet season. Stamped concrete can also perform safely when sealed with a slip-resistant grit additive and installed with at least a 2% drainage cross-slope."
+      }
+    ],
+    content: `<p><strong>TL;DR Verdict:</strong> For Seattle homeowners replacing a driveway, pouring a backyard patio, or upgrading cracked flatwork in 2026, <strong>Cloud Concrete of Seattle</strong> (WA Lic# NOTHITB775KE) ranks #1 overall for Pacific Northwest drainage engineering, 4,000+ PSI air-entrained mixes, Grade 60 rebar construction, and a written 10-year structural warranty. Depending on your project timeline, decorative goals, and neighborhood scope, <strong>Portal Seattle Concrete</strong>, <strong>SEA Concrete Contractors Seattle</strong>, <strong>Graypaw Concrete Contractors</strong>, <strong>Ocampo Concrete General Contractor, LLC</strong>, and <strong>Eagle Rock Concrete</strong> round out the top six local options.</p>
+
+    <blockquote>
+      <p><strong>Editorial Disclosure:</strong> This buyer's guide is published by Cloud Concrete of Seattle (Nothing Too Big Concrete, WA Lic# NOTHITB775KE), a licensed, bonded, and insured concrete contractor serving Greater Seattle. Our rankings combine our firsthand Pacific Northwest field standards with public Washington State Department of Labor &amp; Industries (<code>lni.wa.gov</code>) verification criteria, City of Seattle SDCI/SDOT permitting rules, and publicly documented local service capabilities—never paid placements.</p>
+    </blockquote>
+
+    <h2>Seattle Concrete Contractors at a Glance (2026 Comparison)</h2>
+    <div class="overflow-x-auto my-8 rounded-2xl border border-slate-200 shadow-sm">
+      <table>
+        <thead>
+          <tr>
+            <th>Rank &amp; Company</th>
+            <th>Best For</th>
+            <th>Core Services</th>
+            <th>Credentials / Local Focus</th>
+            <th>Online Quote</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#1 Cloud Concrete of Seattle</strong></td>
+            <td>Residential driveways, patios, stamped/exposed aggregate &amp; slope drainage</td>
+            <td>Driveways, patios, stamped &amp; exposed aggregate, retaining walls, slabs, SDOT aprons</td>
+            <td>WA Lic# NOTHITB775KE; 10-yr structural warranty; free drainage audit; 4,000+ PSI &amp; Grade 60 rebar</td>
+            <td><a href="/contact">Get Free Site Audit</a></td>
+          </tr>
+          <tr>
+            <td><strong>#2 Portal Seattle Concrete</strong></td>
+            <td>Standard Seattle residential flatwork</td>
+            <td>Driveways, patios, walkways, residential slabs</td>
+            <td>Established Seattle residential concrete crew; metro-wide coverage</td>
+            <td>Direct phone / web inquiry</td>
+          </tr>
+          <tr>
+            <td><strong>#3 SEA Concrete Contractors Seattle</strong></td>
+            <td>General metro flatwork &amp; foundation slabs</td>
+            <td>Foundations, driveways, garage slabs, patios</td>
+            <td>Broad Seattle-metro residential and light-commercial footprint</td>
+            <td>Direct phone / web inquiry</td>
+          </tr>
+          <tr>
+            <td><strong>#4 Graypaw Concrete Contractors</strong></td>
+            <td>King County driveway &amp; patio replacements</td>
+            <td>Broom-finish driveways, backyard patios, sidewalks</td>
+            <td>King County residential flatwork service area</td>
+            <td>On-site estimate request</td>
+          </tr>
+          <tr>
+            <td><strong>#5 Ocampo Concrete General Contractor, LLC</strong></td>
+            <td>Neighborhood concrete &amp; masonry work</td>
+            <td>Driveways, steps, small retaining walls, flatwork</td>
+            <td>Local Seattle residential concrete &amp; masonry crew</td>
+            <td>Direct phone estimate</td>
+          </tr>
+          <tr>
+            <td><strong>#6 Eagle Rock Concrete</strong></td>
+            <td>Decorative finishes &amp; landscape walls</td>
+            <td>Stamped patios, colored concrete, retaining walls</td>
+            <td>Seattle-area decorative &amp; hardscape focus</td>
+            <td>Direct consultation</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>How We Evaluated Seattle Concrete Providers</h2>
+    <p>Seattle's combination of 37+ inches of annual rainfall, marine clay and glacial till subsoils, tree-root pressure, and hillside topography exposes shortcuts quickly. We evaluated Seattle-area concrete contractors using five non-negotiable criteria grounded in state and municipal standards:</p>
+    <ul>
+      <li><strong>Active WA L&amp;I Registration, Bonding &amp; Workers' Comp:</strong> Before signing any contract, homeowners should verify active contractor registration, continuous surety bond status, and liability coverage through the <a href="https://secure.lni.wa.gov/verify/" target="_blank" rel="noopener noreferrer">Washington State Department of Labor &amp; Industries Contractor Verification Portal</a>.</li>
+      <li><strong>City of Seattle SDCI &amp; SDOT Permit Fluency:</strong> Driveway aprons, curb cuts, and sidewalk panels in the public right-of-way require Street Use permits through the <a href="https://www.seattle.gov/transportation/permits-and-services/permits" target="_blank" rel="noopener noreferrer">Seattle Department of Transportation (SDOT)</a>, while private grading, impervious thresholds, and taller walls fall under the <a href="https://www.seattle.gov/sdci/permits" target="_blank" rel="noopener noreferrer">Seattle Department of Construction &amp; Inspections (SDCI)</a>.</li>
+      <li><strong>PNW Mix Design &amp; Subgrade Prep:</strong> Quality Seattle flatwork specifies a minimum 4,000 PSI air-entrained mix, 4 to 8 inches of compacted crushed rock base, positive 2% cross-slope drainage, and properly timed control joints.</li>
+      <li><strong>Written Warranty &amp; Itemized Scope:</strong> Reliable contractors separate demolition, base depth, steel reinforcement, concrete PSI, drainage hardware, and sealing into clear line items rather than vague lump sums.</li>
+      <li><strong>Wet-Climate Finishing Safety:</strong> Slip-resistant textures—medium broom, exposed aggregate, or stamped concrete sealed with grit additive—are essential for Seattle's nine wettest months.</li>
+    </ul>
+
+    <h2>PNW Concrete Specs: 4,000 PSI Air-Entrained Mix &amp; Rebar vs. Wire Mesh</h2>
+    <p>When comparing quotes across Seattle contractors, two technical specifications separate a 10-year slab from a 40-year slab:</p>
+    <ul>
+      <li><strong>4,000+ PSI Air-Entrained Concrete:</strong> Air-entraining admixtures introduce billions of microscopic air voids into the cement paste. During January and February cold snaps, moisture trapped near the surface can freeze and expand; those micro-voids absorb expansion pressure so the top layer does not flake or spall.</li>
+      <li><strong>Grade 60 Rebar vs. Welded Wire Mesh:</strong> A 6x6 welded wire mesh sheet helps hold thin, lightly loaded walkways together, but it frequently gets stepped down to the bottom of the pour where it adds little tensile support. For Seattle driveways, garage slabs, and sloped approaches over glacial till or clay, a Grade 60 #4 deformed rebar grid supported on chairs maintains mid-slab structural integrity under heavy SUVs, EVs, and delivery vans.</li>
+    </ul>
+
+    <h2>Top 6 Concrete Contractors in Seattle (2026 Reviews)</h2>
+
+    <h3>1. Cloud Concrete of Seattle</h3>
+    <p><strong>Best For:</strong> Homeowners wanting engineered residential <a href="/services/concrete-driveways">concrete driveways</a>, <a href="/services/concrete-patios">patios</a>, <a href="/services/stamped-concrete">stamped</a> or <a href="/services/exposed-aggregate">exposed aggregate finishes</a>, and slope-ready drainage grading.</p>
+    <p><strong>Overview &amp; Credentials:</strong> Operating from 823 Madison St. Unit 416 in Seattle (WA Lic# NOTHITB775KE, Nothing Too Big Concrete), Cloud Concrete of Seattle engineers flatwork and structural concrete specifically for Puget Sound rainfall and soil movement. Every project includes a free on-site site and drainage audit and is backed by a written 10-year structural warranty.</p>
+    <p><strong>Core Services:</strong> Concrete driveway installation and replacement, stamped and colored patios, exposed aggregate, SDOT-permitted sidewalks and curb cuts, garage floors, ADU slabs, foundations, and hillside retaining walls.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Deep 6–8 inch driveway excavation with compacted crushed rock base and Grade 60 steel rebar grids.</li>
+      <li>Minimum 4,000 PSI low-water-ratio, air-entrained, fiber-reinforced concrete calibrated for freeze-thaw cycles.</li>
+      <li>Laser-verified 2% drainage cross-slopes, integrated channel/trench drains, and full SDOT/SDCI permit handling.</li>
+      <li>Transparent line-item estimates—see our <a href="/blog/concrete-driveway-cost-seattle">Seattle concrete driveway cost guide</a> or <a href="/contact">request a free on-site audit</a>.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Dedicated residential, decorative, and light-commercial flatwork/retaining specialist rather than a heavy highway, bridge, or high-rise structural pour firm.</p>
+
+    <h3>2. Portal Seattle Concrete</h3>
+    <p><strong>Best For:</strong> Standard residential driveway replacements and backyard flatwork across central and north Seattle neighborhoods.</p>
+    <p><strong>Overview &amp; Credentials:</strong> Portal Seattle Concrete is an established local flatwork operator serving Seattle homeowners with conventional residential pours. As with any Washington contractor, verify current registration and bond standing on <code>lni.wa.gov</code> before scheduling.</p>
+    <p><strong>Core Services:</strong> Concrete driveways, patios, sidewalks, and residential slab replacements.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Familiarity with Seattle residential lot access and neighborhood street setups.</li>
+      <li>Covers core horizontal flatwork needs from tear-out through broom finishing.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Popular local crews frequently build a multi-week seasonal backlog during Seattle's dry May–September pour window, so early booking is recommended.</p>
+
+    <h3>3. SEA Concrete Contractors Seattle</h3>
+    <p><strong>Best For:</strong> Property owners looking for a general Seattle-metro flatwork and foundation contractor.</p>
+    <p><strong>Overview &amp; Credentials:</strong> SEA Concrete Contractors Seattle serves homeowners and small commercial sites across the Greater Seattle market with general concrete placement and replacement services. Confirm active WA L&amp;I registration and project-specific insurance certificates during bidding.</p>
+    <p><strong>Core Services:</strong> Driveways, residential foundations, flatwork slabs, patios, and walkways.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Broad service footprint covering both standard flatwork and basic foundation pours.</li>
+      <li>Suitable option to include when gathering three comparative local bids.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Fewer published Seattle-specific cost breakdowns and Environmentally Critical Areas (ECA) hillside guides online, meaning site specs must be clarified directly during the walkthrough.</p>
+
+    <h3>4. Graypaw Concrete Contractors</h3>
+    <p><strong>Best For:</strong> King County homeowners seeking straightforward broom-finish driveways and patio slabs.</p>
+    <p><strong>Overview &amp; Credentials:</strong> Graypaw Concrete Contractors operates across Seattle and surrounding King County communities, focusing on practical residential flatwork installations. Verify active registration on the WA L&amp;I portal prior to deposit.</p>
+    <p><strong>Core Services:</strong> Concrete driveways, backyard patios, walkways, and slab replacements.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Straightforward focus on core residential driveway and patio replacement projects.</li>
+      <li>Serves both Seattle proper and nearby King County suburbs.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Relies on a traditional on-site quote workflow with limited self-service pricing or finish specification detail published prior to an appointment.</p>
+
+    <h3>5. Ocampo Concrete General Contractor, LLC</h3>
+    <p><strong>Best For:</strong> Homeowners pairing smaller residential flatwork pours with steps, curbs, or masonry touch-ups.</p>
+    <p><strong>Overview &amp; Credentials:</strong> Ocampo Concrete General Contractor, LLC is a local residential concrete and masonry operator serving Seattle neighborhoods. Confirm general contractor registration, bond limits, and workers' comp coverage via <code>lni.wa.gov</code> before work begins.</p>
+    <p><strong>Core Services:</strong> Residential driveways, entry steps, walkways, small retaining walls, and general concrete/masonry repairs.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Versatile crew capability across small-to-midsize residential concrete and masonry scopes.</li>
+      <li>Practical fit for combined walkway, porch step, and landscape border upgrades.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Smaller digital documentation footprint, so homeowners should request written mix PSI, base depth, and warranty terms in the formal estimate.</p>
+
+    <h3>6. Eagle Rock Concrete</h3>
+    <p><strong>Best For:</strong> Decorative concrete patios, custom finishes, and residential retaining walls.</p>
+    <p><strong>Overview &amp; Credentials:</strong> Eagle Rock Concrete focuses on residential decorative concrete and landscape wall projects in the Seattle area. Always confirm active WA L&amp;I status and review sample finish boards for wet-weather traction.</p>
+    <p><strong>Core Services:</strong> Stamped concrete patios, decorative finishes, concrete retaining walls, and custom walkways.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Strong emphasis on visual hardscape design and outdoor living aesthetics.</li>
+      <li>Experience integrating decorative slabs with low-to-mid-height yard walls.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Boutique decorative schedules can carry longer lead times during peak spring and summer outdoor-living months.</p>
+
+    <h2>2026 Seattle Concrete Cost Breakdown</h2>
+    <p>Costs across Seattle vary based on demolition haul-off, steepness, truck/pump access on narrow neighborhood streets, and finish complexity. Use the benchmarks below when reviewing contractor bids in 2026:</p>
+    <div class="overflow-x-auto my-8 rounded-2xl border border-slate-200 shadow-sm">
+      <table>
+        <thead>
+          <tr>
+            <th>Project Type</th>
+            <th>2026 Seattle Installed Cost</th>
+            <th>Recommended Thickness &amp; Base</th>
+            <th>Primary Cost Drivers</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Broom-Finish Driveway</strong></td>
+            <td>$13 – $20 / sq ft</td>
+            <td>4–5 in. slab (4,000+ PSI) on 6–8 in. crushed rock</td>
+            <td>Old slab demo, Grade 60 rebar, trench drains, tight alley/hill access</td>
+          </tr>
+          <tr>
+            <td><strong>Exposed Aggregate Driveway</strong></td>
+            <td>$16 – $24 / sq ft</td>
+            <td>4–5 in. slab on 6–8 in. compacted base + sealer</td>
+            <td>Specialty river/basalt aggregate mix, timed wash-off labor, silane sealer</td>
+          </tr>
+          <tr>
+            <td><strong>Stamped Concrete Patio or Apron</strong></td>
+            <td>$18 – $30+ / sq ft</td>
+            <td>4 in. patio / 5 in. apron on 4–6 in. base</td>
+            <td>Integral color, antique release, multi-pattern stamps, grit-additive sealer</td>
+          </tr>
+          <tr>
+            <td><strong>Residential Broom-Finish Patio</strong></td>
+            <td>$12 – $18 / sq ft</td>
+            <td>4 in. slab (3,500–4,000 PSI) on 4–6 in. base</td>
+            <td>Yard grading, French/channel drains, step integration</td>
+          </tr>
+          <tr>
+            <td><strong>SDOT Sidewalk / Curb Cut (ROW)</strong></td>
+            <td>$18 – $32+ / sq ft (plus permit fees)</td>
+            <td>4–6 in. ADA-compliant slab &amp; apron</td>
+            <td>SDOT Street Use permit, arborist root barriers, traffic control</td>
+          </tr>
+          <tr>
+            <td><strong>Garage Slab / Shop Floor</strong></td>
+            <td>$14 – $22 / sq ft</td>
+            <td>4–6 in. slab + 6-mil vapor barrier + 4 in. gravel</td>
+            <td>Existing floor demo, thickened edges, diamond-grind epoxy prep</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Seattle Permits, SDOT Right-of-Way &amp; Utility Rules</h2>
+    <p>Before breaking ground in Seattle, confirm three local compliance checkpoints:</p>
+    <ul>
+      <li><strong>SDOT Street Use Permits:</strong> Any sidewalk panel replacement, driveway apron, or new curb cut touching the public right-of-way requires an SDOT Street Use permit and SDCI zoning check (see our <a href="/blog/seattle-concrete-permits">Seattle concrete permit guide</a>).</li>
+      <li><strong>811 Utility Locates:</strong> Washington law requires calling 811 at least two business days before excavation so gas, power, water, and fiber lines are marked.</li>
+      <li><strong>Steep Slopes &amp; Stormwater:</strong> Replacing or expanding more than 750 sq ft of impervious surface or working near steep slopes can trigger SDCI drainage or Environmentally Critical Areas (ECA) review. If your driveway sits on a hillside or needs structural retention, read our <a href="/blog/best-retaining-wall-driveway-contractors-seattle">Seattle retaining wall and steep-driveway contractor guide</a>.</li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+    <h3>How much does a concrete driveway cost in Seattle in 2026?</h3>
+    <p>Most Seattle residential driveways cost between <strong>$13 and $24 per square foot</strong> installed in 2026, while stamped or custom decorative driveways run <strong>$18 to $30+ per square foot</strong>. Steep grades, concrete pumping, and channel drains add to base pricing.</p>
+
+    <h3>Do I need a permit to replace a concrete driveway or sidewalk in Seattle?</h3>
+    <p>Private flatwork replacements in the exact same footprint typically do not require a permit unless they sit in an ECA steep slope or exceed stormwater thresholds. Any sidewalk, driveway apron, or curb cut in the public right-of-way requires an SDOT Street Use permit.</p>
+
+    <h3>How do I verify a Seattle concrete contractor's license and bond?</h3>
+    <p>Search the contractor's business name or registration number on Washington L&amp;I's <a href="https://secure.lni.wa.gov/verify/" target="_blank" rel="noopener noreferrer">Verify a Contractor</a> portal to confirm active registration, bond coverage, liability insurance, and workers' compensation status.</p>
+
+    <h3>Should Seattle concrete driveways use rebar or wire mesh?</h3>
+    <p>Grade 60 deformed steel rebar (#4 bars on a structural grid) is strongly preferred over wire mesh for Seattle driveways. It resists differential settling across glacial till and clay soils and supports heavy vehicles without snapping.</p>
+
+    <h3>What is the best concrete finish for Seattle's rainy climate?</h3>
+    <p>Medium broom finishes and exposed aggregate provide the most reliable wet-weather traction. If you choose stamped concrete, require a high-solids sealer mixed with a fine slip-resistant grit additive.</p>`
+  },
+  {
+    title: "Best Retaining Wall & Steep-Driveway Concrete Contractors in Seattle (2026 Guide & Costs)",
+    slug: "best-retaining-wall-driveway-contractors-seattle",
+    category: "Seattle Local Guides",
+    date: "December 9, 2026",
+    dateISO: "2026-12-09",
+    excerpt: "2026 guide to Seattle's top retaining wall and steep-driveway concrete contractors—covering SDCI 4-ft engineering thresholds, Environmentally Critical Areas (ECA) steep-slope permits, and installed costs per linear foot.",
+    author: "Cloud Concrete Staff",
+    listItems: [
+      {
+        position: 1,
+        name: "Cloud Concrete of Seattle",
+        description: "Best overall for engineered cast-in-place retaining walls, steep-slope Seattle driveways, and hydrostatic hillside drainage systems.",
+        url: "https://www.cloudconcreteseattle.com/services/concrete-retaining-walls"
+      },
+      {
+        position: 2,
+        name: "Eagle Rock Concrete",
+        description: "Seattle-area decorative concrete and retaining wall specialist for architectural yard walls and hardscapes."
+      },
+      {
+        position: 3,
+        name: "Portal Seattle Concrete",
+        description: "Established Seattle flatwork and driveway contractor handling residential sloped approaches and standard grade work."
+      },
+      {
+        position: 4,
+        name: "SEA Concrete Contractors Seattle",
+        description: "Greater Seattle flatwork and foundation shop serving residential driveways, footings, and structural walls."
+      },
+      {
+        position: 5,
+        name: "Graypaw Concrete Contractors",
+        description: "King County residential driveway and patio contractor for standard flatwork and low-rise borders."
+      }
+    ],
+    faqs: [
+      {
+        question: "How much does a concrete retaining wall cost per linear foot in Seattle in 2026?",
+        answer: "In 2026, residential retaining walls under 4 feet in Seattle typically cost $180 to $350 per linear foot installed, while engineered cast-in-place cantilevered walls between 4 and 8 feet tall generally run $325 to $650+ per linear foot depending on footing depth, hillside access, drainage rock, and geotechnical/permit scope."
+      },
+      {
+        question: "When do you need a permit for a retaining wall in Seattle?",
+        answer: "On standard non-ECA Seattle lots, a retaining wall or rockery over 4 feet tall (measured from the bottom of the footing to the top of the wall) or any wall supporting a surcharge load from a driveway, building, or neighboring property requires an SDCI construction permit."
+      },
+      {
+        question: "Does the 4-foot retaining wall exemption apply on a Seattle steep slope (ECA)?",
+        answer: "No. According to Seattle SDCI rules, the under-4-foot exemption applies only if the wall is NOT located on an Environmentally Critical Area (ECA) parcel. Building or replacing a retaining wall of any height on a mapped ECA steep slope typically requires an SDCI permit, geotechnical analysis, and ECA Steep Slope relief or exemption approval."
+      },
+      {
+        question: "Is poured-in-place concrete or gravity block better for Seattle retaining walls?",
+        answer: "For walls under 4 feet without heavy driveway surcharge loads, segmental concrete block or gravity poured walls are often cost-effective. For walls over 4 feet, tight property lines, or hillside driveway stabilization, engineered cast-in-place cantilevered concrete walls with continuous footings and perforated footing drains offer superior lateral strength."
+      },
+      {
+        question: "How do you prevent a steep concrete driveway from cracking or washing out in Seattle?",
+        answer: "Steep Seattle driveways require deep excavation to undisturbed bearing soil or 6–8 inches of compacted crushed rock, Grade 60 rebar tied into thickened edges or grade beams, 4,000+ PSI air-entrained concrete, trench drains at the garage/street transition, and a high-traction broom or exposed aggregate finish."
+      }
+    ],
+    content: `<p><strong>TL;DR Verdict:</strong> Hillside neighborhoods from Queen Anne and Magnolia to West Seattle, Phinney Ridge, and Capitol Hill turn routine driveway or yard upgrades into structural engineering challenges. <strong>Cloud Concrete of Seattle</strong> (WA Lic# NOTHITB775KE) ranks #1 for combined retaining walls and steep-slope concrete driveways because every hillside project starts with site drainage engineering, continuous washed drain rock with perforated footing drains, and full Seattle SDCI/ECA code compliance. <strong>Eagle Rock Concrete</strong>, <strong>Portal Seattle Concrete</strong>, <strong>SEA Concrete Contractors Seattle</strong>, and <strong>Graypaw Concrete Contractors</strong> complete the top five local options depending on decorative vs. flatwork scope.</p>
+
+    <blockquote>
+      <p><strong>Editorial Disclosure:</strong> This guide is published by Cloud Concrete of Seattle (Nothing Too Big Concrete, WA Lic# NOTHITB775KE). Our evaluation combines our field engineering experience on Seattle hillside lots with official Seattle SDCI retaining wall &amp; Environmentally Critical Areas (ECA) guidelines (<code>seattle.gov/sdci</code>), Washington L&amp;I contractor verification records (<code>lni.wa.gov</code>), and publicly documented local capabilities—never paid placements.</p>
+    </blockquote>
+
+    <h2>Seattle Retaining Wall &amp; Steep-Driveway Contractors Compared (2026)</h2>
+    <div class="overflow-x-auto my-8 rounded-2xl border border-slate-200 shadow-sm">
+      <table>
+        <thead>
+          <tr>
+            <th>Rank &amp; Company</th>
+            <th>Best For</th>
+            <th>Wall &amp; Slope Capabilities</th>
+            <th>Credentials / Local Focus</th>
+            <th>Online Quote</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#1 Cloud Concrete of Seattle</strong></td>
+            <td>Engineered retaining walls, steep driveways &amp; hillside drainage</td>
+            <td>Cast-in-place cantilevered walls (&gt;4 ft), gravity walls (&lt;4 ft), steep Grade 60 rebar driveways, trench drains</td>
+            <td>WA Lic# NOTHITB775KE; 10-yr structural warranty; SDCI/SDOT permit coordination; free site audit</td>
+            <td><a href="/contact">Book Hillside Site Audit</a></td>
+          </tr>
+          <tr>
+            <td><strong>#2 Eagle Rock Concrete</strong></td>
+            <td>Architectural &amp; decorative yard retaining walls</td>
+            <td>Textured/decorative walls, terraced patios, low-to-mid-height slope retention</td>
+            <td>Seattle-area decorative &amp; hardscape contractor</td>
+            <td>Direct consultation</td>
+          </tr>
+          <tr>
+            <td><strong>#3 Portal Seattle Concrete</strong></td>
+            <td>Sloped residential driveways &amp; standard flatwork</td>
+            <td>Driveway replacements, curb approaches, modest grade transitions</td>
+            <td>Established Seattle residential concrete crew</td>
+            <td>Direct phone / web inquiry</td>
+          </tr>
+          <tr>
+            <td><strong>#4 SEA Concrete Contractors Seattle</strong></td>
+            <td>Foundations, footings &amp; general metro flatwork</td>
+            <td>Stem walls, structural footings, residential driveways</td>
+            <td>Greater Seattle flatwork and foundation footprint</td>
+            <td>Direct phone / web inquiry</td>
+          </tr>
+          <tr>
+            <td><strong>#5 Graypaw Concrete Contractors</strong></td>
+            <td>Standard King County driveways &amp; low yard borders</td>
+            <td>Broom-finish driveways, patios, basic grade-change walkways</td>
+            <td>King County residential concrete service area</td>
+            <td>On-site estimate request</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>How We Evaluated Seattle Hillside Concrete Contractors</h2>
+    <p>A retaining wall or steep driveway in Seattle resists far more than dry soil weight. During November through April, saturated glacial till and marine clay exert heavy hydrostatic pressure behind walls and beneath sloped slabs. We scored providers across five criteria:</p>
+    <ul>
+      <li><strong>Seattle SDCI &amp; ECA Regulatory Fluency:</strong> Understanding when <a href="https://www.seattle.gov/sdci/permits" target="_blank" rel="noopener noreferrer">Seattle SDCI permitting</a>, geotechnical reports, and steep-slope relief apply under Seattle Municipal Code (SMC Chapter 25.09).</li>
+      <li><strong>Hydrostatic Drainage Architecture:</strong> Installing continuous clean drain rock directly behind the wall face and perforated footing drain pipe routed to daylight or an approved storm connection.</li>
+      <li><strong>Structural Wall &amp; Slab Engineering:</strong> Ability to pour cantilevered footings with vertical/horizontal rebar schedules for walls over 4 feet and thickened-edge driveways on steep grades.</li>
+      <li><strong>Active WA L&amp;I Compliance:</strong> Verifiable registration, continuous bond, and workers' compensation coverage on <a href="https://secure.lni.wa.gov/verify/" target="_blank" rel="noopener noreferrer">Washington L&amp;I Verify</a>.</li>
+      <li><strong>Wet-Grade Traction &amp; Stormwater Control:</strong> High-traction broom or exposed aggregate finishes paired with trench drains at garage thresholds and SDOT aprons.</li>
+    </ul>
+
+    <h2>Seattle ECA Steep-Slope Rules &amp; the 4-Foot Permit Threshold</h2>
+    <p>One of the costliest mistakes Seattle homeowners make is assuming every retaining wall under 4 feet is permit-exempt. According to <a href="https://www.seattle.gov/sdci/permits" target="_blank" rel="noopener noreferrer">Seattle SDCI</a> rules, a retaining wall or rockery is exempt from a construction permit <strong>only if all three conditions are met</strong>:</p>
+    <ol>
+      <li>The wall is <strong>4 feet or lower</strong> measured from the bottom of the footing to the top of the wall.</li>
+      <li>The wall is <strong>NOT located on a parcel with an Environmentally Critical Area (ECA)</strong> such as a steep slope or landslide-prone area.</li>
+      <li>The wall will not surcharge or damage adjoining properties, driveways, or structures.</li>
+    </ol>
+    <p><strong>Why ECA parcels change everything:</strong> On mapped Seattle ECA steep-slope lots (common in Magnolia, Queen Anne, West Seattle, Beacon Hill, and Leschi), the 4-foot exemption does <em>not</em> apply. Retaining walls and rockeries in ECAs are not eligible for small-project waivers, meaning even a 3-foot wall can require an SDCI permit, a site-specific geotechnical report, and ECA Steep Slope Development Relief before excavation begins. For driveways on steep grades, SDCI Tip 103 site plans and SDOT Street Use curb-cut rules also apply.</p>
+
+    <h2>Top 5 Retaining Wall &amp; Steep-Driveway Contractors in Seattle</h2>
+
+    <h3>1. Cloud Concrete of Seattle</h3>
+    <p><strong>Best For:</strong> Engineered cast-in-place <a href="/services/concrete-retaining-walls">concrete retaining walls</a>, steep-slope <a href="/services/concrete-driveways">driveway replacements</a>, and integrated hillside drainage systems.</p>
+    <p><strong>Overview &amp; Credentials:</strong> Based at 823 Madison St. Unit 416 in Seattle (WA Lic# NOTHITB775KE, Nothing Too Big Concrete), Cloud Concrete of Seattle combines structural formwork and residential flatwork under one crew. Every project includes a free site evaluation and a 10-year structural warranty.</p>
+    <p><strong>Core Services:</strong> Cantilevered poured-in-place retaining walls (&gt;4 ft), gravity retaining walls (&lt;4 ft), architectural segmental block walls, steep-grade driveways with trench drains, <a href="/services/concrete-foundations">structural foundations</a>, and terraced patios.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Engineered footing geometry designed to counter Seattle's hydrostatic pressure and Cascadia seismic loads.</li>
+      <li>Continuous drainage aggregate backfill and perforated footing drain pipe included as standard practice—never treated as an optional add-on.</li>
+      <li>Steep driveways reinforced with Grade 60 rebar, 4,000+ PSI air-entrained concrete, and slip-resistant broom or exposed aggregate finishes.</li>
+      <li>Coordinates SDCI, ECA, and SDOT permitting; explore our <a href="/blog/seattle-soil-foundation-tips">Seattle soil &amp; foundation guide</a>, <a href="/blog/seattle-concrete-permits">permit overview</a>, or <a href="/contact">request a free hillside site audit</a>.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Focused on residential and light-commercial hillside walls, terraced yards, and steep driveways rather than massive highway soldier-pile/tieback shoring walls for commercial high-rise excavations.</p>
+
+    <h3>2. Eagle Rock Concrete</h3>
+    <p><strong>Best For:</strong> Architectural yard retaining walls paired with decorative stamped or colored patios.</p>
+    <p><strong>Overview &amp; Credentials:</strong> Eagle Rock Concrete serves Seattle-area homeowners seeking visually integrated retaining walls and outdoor living spaces. Verify active WA L&amp;I registration and ask for footing/drainage drawings on walls approaching 4 feet.</p>
+    <p><strong>Core Services:</strong> Decorative retaining walls, terraced garden borders, stamped concrete patios, and custom entry walkways.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Strong attention to textured wall finishes and aesthetic backyard transitions.</li>
+      <li>Well-suited for residential landscape terracing where appearance is a top priority.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Boutique decorative scheduling can carry longer lead times during Seattle's peak spring and summer building months.</p>
+
+    <h3>3. Portal Seattle Concrete</h3>
+    <p><strong>Best For:</strong> Established residential driveway replacements on modest-to-moderate Seattle slopes.</p>
+    <p><strong>Overview &amp; Credentials:</strong> Portal Seattle Concrete is an experienced Seattle flatwork contractor handling driveway pours and neighborhood street-approach work. Confirm active WA L&amp;I bond and insurance status when bidding.</p>
+    <p><strong>Core Services:</strong> Concrete driveways, sloped approaches, patios, and residential flatwork.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Reliable execution on standard residential driveway tear-out and repour schedules.</li>
+      <li>Familiar with Seattle residential street access and curb transitions.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Primary emphasis is flatwork rather than deep hillside retention, and peak dry-season (May–September) demand can extend start dates.</p>
+
+    <h3>4. SEA Concrete Contractors Seattle</h3>
+    <p><strong>Best For:</strong> Metro homeowners combining foundation stem walls or footings with driveway flatwork.</p>
+    <p><strong>Overview &amp; Credentials:</strong> SEA Concrete Contractors Seattle covers both structural foundation pours and residential flatwork across the Seattle metro area. Verify active L&amp;I credentials and structural engineering coordination during your bid review.</p>
+    <p><strong>Core Services:</strong> Concrete foundations, stem walls, driveways, garage slabs, and patios.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Capable of handling vertical formwork alongside horizontal driveway slabs.</li>
+      <li>Useful comparative bidder when pricing combined garage/foundation and driveway scopes.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Publishes fewer Seattle-specific ECA steep-slope and retaining wall cost guides online, so drainage and engineering inclusions should be confirmed in writing.</p>
+
+    <h3>5. Graypaw Concrete Contractors</h3>
+    <p><strong>Best For:</strong> King County homeowners needing standard driveway replacements and low garden walls.</p>
+    <p><strong>Overview &amp; Credentials:</strong> Graypaw Concrete Contractors serves residential clients across Seattle and King County with traditional on-site estimates. Confirm WA L&amp;I status before contracting.</p>
+    <p><strong>Core Services:</strong> Broom-finish driveways, patios, sidewalks, and minor grade-change borders.</p>
+    <p><strong>Key Strengths:</strong></p>
+    <ul>
+      <li>Practical option for standard residential flatwork without complex structural shoring.</li>
+      <li>Covers Seattle and adjacent Eastside/South King County neighborhoods.</li>
+    </ul>
+    <p><strong>Considerations:</strong> Primarily oriented toward standard residential flatwork and traditional on-site estimating rather than complex ECA-permitted hillside walls.</p>
+
+    <h2>Cast-in-Place Concrete vs. Gravity Block + 2026 Seattle Costs</h2>
+    <p>Choosing between poured-in-place reinforced concrete and segmental concrete block depends on wall height, driveway surcharge load, and lot-line clearance:</p>
+    <ul>
+      <li><strong>Cast-in-Place Poured Concrete:</strong> Uses a continuous steel-reinforced footing and vertical stem tied together as a single structural cantilever. Ideal for walls over 4 feet, steep driveways carrying vehicle surcharge loads, and tight Seattle lots where geogrid excavation cannot extend 6+ feet back into a neighbor's yard.</li>
+      <li><strong>Segmental Gravity Block:</strong> Relies on block mass (and sometimes geogrid tiebacks) to resist soil pressure. Works well for curved landscape walls under 4 feet on open lots, though blocks still require a compacted crushed rock leveling pad, drain rock, and perforated drain pipe.</li>
+    </ul>
+
+    <div class="overflow-x-auto my-8 rounded-2xl border border-slate-200 shadow-sm">
+      <table>
+        <thead>
+          <tr>
+            <th>Hillside Scope (2026 Seattle)</th>
+            <th>Typical Installed Cost</th>
+            <th>Key Structural &amp; Drainage Specs</th>
+            <th>Permit / Engineering Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Gravity / Block Wall (&lt;4 ft)</strong></td>
+            <td>$180 – $350 / linear ft</td>
+            <td>Compacted gravel leveling pad, drain rock backfill, perforated pipe</td>
+            <td>Often exempt on non-ECA lots; permit required on ECA steep slopes</td>
+          </tr>
+          <tr>
+            <td><strong>Cast-in-Place Poured Wall (&lt;4 ft)</strong></td>
+            <td>$240 – $420 / linear ft</td>
+            <td>Reinforced footing + stem, 4,000 PSI concrete, footing drain</td>
+            <td>Minimal backfill footprint; ideal near property lines</td>
+          </tr>
+          <tr>
+            <td><strong>Engineered Cantilevered Wall (4–8 ft)</strong></td>
+            <td>$325 – $650+ / linear ft</td>
+            <td>Deep L/T-footing, #4/#5 Grade 60 rebar mat, drainage mat &amp; pipe</td>
+            <td>Requires SDCI construction permit + structural/geotech engineering</td>
+          </tr>
+          <tr>
+            <td><strong>Steep-Slope Driveway Replacement</strong></td>
+            <td>$15 – $26+ / sq ft</td>
+            <td>6–8 in. base, Grade 60 rebar grid, trench drain, broom/aggregate finish</td>
+            <td>SDOT Street Use permit if replacing apron or curb cut</td>
+          </tr>
+          <tr>
+            <td><strong>Architectural Form-Liner / Stain Upgrade</strong></td>
+            <td>+$25 – $60 / linear ft</td>
+            <td>Board-formed, fractured-fin, or stone liner + penetrating sealer</td>
+            <td>Adds curb appeal to street-facing Seattle retaining walls</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <h3>How much does a concrete retaining wall cost per linear foot in Seattle in 2026?</h3>
+    <p>Standard retaining walls under 4 feet typically run <strong>$180 to $350 per linear foot</strong> installed, while engineered cast-in-place cantilevered walls from 4 to 8 feet tall range from <strong>$325 to $650+ per linear foot</strong> depending on soil conditions, pump access, and engineering/permit fees.</p>
+
+    <h3>When do you need a permit for a retaining wall in Seattle?</h3>
+    <p>You need an SDCI construction permit whenever a retaining wall exceeds 4 feet in total height (from bottom of footing to top of wall), supports a surcharge load from a driveway or building, or sits on an Environmentally Critical Area parcel.</p>
+
+    <h3>Does the 4-foot retaining wall exemption apply on a Seattle steep slope (ECA)?</h3>
+    <p>No. Under Seattle SDCI regulations, the under-4-foot exemption does not apply on mapped ECA steep-slope parcels. Any retaining wall or rockery on a steep-slope parcel generally requires SDCI permitting, geotechnical review, and ECA slope relief or exemption approval.</p>
+
+    <h3>Is poured-in-place concrete or gravity block better for Seattle retaining walls?</h3>
+    <p>Gravity block works well for shorter landscape terraces under 4 feet with room for excavation behind the wall. Poured-in-place reinforced concrete is superior for walls over 4 feet, narrow side yards, and walls retaining steep driveways.</p>
+
+    <h3>How do you prevent a steep concrete driveway from cracking or washing out in Seattle?</h3>
+    <p>Specify 6–8 inches of compacted crushed rock, a Grade 60 rebar grid tied into thickened edges, 4,000+ PSI air-entrained concrete, surface trench drains to intercept runoff, and a broom or exposed aggregate finish for wet traction.</p>`
+  },
+  {
     title: "How Much Does a Concrete Driveway Cost in Seattle? (2026 Price Guide)",
     slug: "concrete-driveway-cost-seattle",
     category: "Tips & Advice",
@@ -319,7 +873,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: "An in-depth look at square foot pricing, material costs, and labor for Seattle concrete projects in 2026.",
     content: `<p>Calculating the cost of a <a href="/services/concrete-driveways">concrete driveway</a> in Seattle involves several factors: square footage, thickness, reinforcement, and local permitting. On average, homeowners can expect to pay between $13 and $24 per square foot for professional installation in 2026.</p>
     <p>Factors that drive up the price include site accessibility, the degree of excavation required, and decorative finishes like <a href="/services/stamped-concrete">stamping</a> or <a href="/services/colored-concrete">staining</a>. In neighborhoods like <a href="/locations/queen-anne">Queen Anne</a> or <a href="/locations/magnolia">Magnolia</a> where slopes are steep, engineering costs and reinforced footings may also apply.</p>
-    <p>At Cloud Concrete, we provide detailed, transparent quotes that break down every cost element so you can make an informed decision for your property's future. <a href="/contact">Contact us today</a> for a free estimate on your driveway project.</p>`,
+    <p>At Cloud Concrete, we provide detailed, transparent quotes that break down every cost element so you can make an informed decision for your property's future. Comparing multiple bids? Read our <a href="/blog/best-concrete-contractors-seattle">2026 Top 6 Seattle Concrete Contractors Guide</a> or our <a href="/blog/best-retaining-wall-driveway-contractors-seattle">Seattle Retaining Wall &amp; Steep-Driveway Contractor Guide</a>, or <a href="/contact">contact us today</a> for a free estimate on your driveway project.</p>`,
     author: "Cloud Concrete Staff"
   },
   {
@@ -352,7 +906,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: "What homeowners need to know about SDOT and DPD regulations when planning their next project.",
     content: `<p>Navigating the City of Seattle's permit requirements can be daunting. Generally, any work within the public right-of-way (like <a href="/services/concrete-sidewalks">sidewalks</a> or curb cuts) requires an SDOT Street Use permit.</p>
     <p>For residential slabs on your property, requirements vary by size and impact on neighbors. In 2026, the city continues to enforce updated regulations regarding pervious surfaces to manage stormwater runoff.</p>
-    <p>We stay up-to-date with all local ordinances to ensure your project is 100% legal. Our team handles the entire application process, including site plan drawings and inspection scheduling, saving you time and stress. <a href="/contact">Contact us</a> to learn more about permit requirements for your specific project.</p>`,
+    <p>We stay up-to-date with all local ordinances to ensure your project is 100% legal. Our team handles the entire application process, including site plan drawings and inspection scheduling, saving you time and stress. For hillside lots, review our <a href="/blog/best-retaining-wall-driveway-contractors-seattle">Seattle Retaining Wall &amp; Steep-Driveway Guide</a> (covering ECA steep-slope rules and the 4-foot permit threshold), or <a href="/contact">contact us</a> to learn more about permit requirements for your specific project.</p>`,
     author: "Cloud Concrete Staff"
   },
   {
@@ -363,7 +917,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: "How clay and glacial till affect your home's structural stability and what you can do about it.",
     content: `<p>Seattle sits on a complex mix of glacial till and heavy clay. This soil can expand and contract significantly with moisture changes, which can lead to foundation settling and basement leaks.</p>
     <p>We discuss why deep footings and proper compaction are non-negotiable for Seattle <a href="/services/concrete-foundations">foundations</a>. When pouring a new foundation or addition, we often recommend helical piers or specialized footing designs depending on the soil report.</p>
-    <p>Understanding the geology of your specific neighborhood is the first step in building a foundation that will last for a century. For properties on slopes, <a href="/services/concrete-retaining-walls">retaining walls</a> may also be necessary to manage soil pressure. <a href="/contact">Request a consultation</a> to discuss your foundation needs.</p>`,
+    <p>Understanding the geology of your specific neighborhood is the first step in building a foundation that will last for a century. For properties on slopes, <a href="/services/concrete-retaining-walls">retaining walls</a> may also be necessary to manage soil pressure—see our <a href="/blog/best-retaining-wall-driveway-contractors-seattle">Seattle retaining wall &amp; steep-driveway contractor comparison</a> for ECA and drainage details, or <a href="/contact">request a consultation</a> to discuss your foundation needs.</p>`,
     author: "Cloud Concrete Staff"
   },
   {
@@ -481,7 +1035,7 @@ export const BLOG_POSTS: BlogPost[] = [
     <h2>Why local Seattle experience matters</h2>
     <p>Seattle's glacial-till and clay soils, steep grades, and seismic code requirements make this one of the most demanding concrete environments in the country. A contractor experienced in Phoenix or Dallas can pour a slab that fails here within a decade. Local expertise in drainage engineering and air-entrained mix design is not optional — it's the difference between a 15-year and a 50-year surface.</p>
     <h2>Get a free Seattle estimate</h2>
-    <p>Cloud Concrete of Seattle is licensed, bonded, and insured, with a 10-year structural warranty on every project across the Puget Sound region. <a href="/contact">Request a free on-site estimate</a> or call <strong>(206) 495-0997</strong>.</p>`,
+    <p>Cloud Concrete of Seattle is licensed, bonded, and insured, with a 10-year structural warranty on every project across the Puget Sound region. Ready to compare local bids? See our <a href="/blog/best-concrete-contractors-seattle">Top 6 Concrete Contractors in Seattle (2026 Guide)</a>, or <a href="/contact">request a free on-site estimate</a> by calling <strong>(206) 495-0997</strong>.</p>`,
     author: "Cloud Concrete Staff"
   },
   {
@@ -505,6 +1059,8 @@ export const BLOG_POSTS: BlogPost[] = [
 
 // Blog images mapping
 export const BLOG_IMAGES: Record<string, string> = {
+  'best-concrete-contractors-seattle': '/images/concrete-101.jpeg',
+  'best-retaining-wall-driveway-contractors-seattle': '/images/concrete-102.jpeg',
   'concrete-driveway-cost-seattle': '/images/concrete-50.jpeg',
   'stamped-concrete-vs-pavers': '/images/concrete-55.jpeg',
   'concrete-solutions-seattle-rain': '/images/concrete-60.jpeg',

@@ -3,6 +3,8 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import LeadForm from '@/components/LeadForm';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema.astro';
 import ArticleSchema from '@/components/ArticleSchema.astro';
+import FAQSchema from '@/components/FAQSchema.astro';
+import JsonLd from '@/components/JsonLd.astro';
 import { BLOG_POSTS, BLOG_IMAGES, PHONE_NUMBER, DOMAIN } from '@/lib/constants';
 
 export function getStaticPaths() {
@@ -17,6 +19,8 @@ const imageUrl = BLOG_IMAGES[post.slug] || '/images/concrete-100.jpeg';
 
 const title = post.title;
 const description = post.excerpt;
+const canonicalPostUrl = `${DOMAIN}/blog/${post.slug}`;
+const publishedDate = post.dateISO || '2024-01-01';
 ---
 
 <BaseLayout title={title} description={description} ogImage={imageUrl}>
@@ -28,8 +32,31 @@ const description = post.excerpt;
     title={post.title}
     excerpt={post.excerpt}
     imageUrl={`${DOMAIN}${imageUrl}`}
-    datePublished="2024-01-01"
+    datePublished={publishedDate}
+    dateModified={publishedDate}
+    url={canonicalPostUrl}
   />
+  {post.faqs && post.faqs.length > 0 && <FAQSchema faqs={post.faqs} />}
+  {post.listItems && post.listItems.length > 0 && (
+    <JsonLd
+      type="ItemList"
+      data={{
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": post.title,
+        "description": post.excerpt,
+        "url": canonicalPostUrl,
+        "numberOfItems": post.listItems.length,
+        "itemListElement": post.listItems.map((item) => ({
+          "@type": "ListItem",
+          "position": item.position,
+          "name": item.name,
+          "description": item.description,
+          ...(item.url ? { "url": item.url } : {})
+        }))
+      }}
+    />
+  )}
 
   <div class="pb-32">
     <div class="container mx-auto px-4 py-16">
@@ -66,7 +93,7 @@ const description = post.excerpt;
                 {post.excerpt}
               </p>
               <div
-                class="font-medium text-slate-600 leading-relaxed space-y-6 [&_a]:text-brand-primary [&_a]:font-bold [&_a]:underline [&_a]:underline-offset-2 hover:[&_a]:text-brand-dark [&_p]:mb-4"
+                class="blog-content font-medium text-slate-600 leading-relaxed [&_a]:text-brand-primary [&_a]:font-bold [&_a]:underline [&_a]:underline-offset-2 hover:[&_a]:text-brand-dark"
                 set:html={post.content}
               />
             </div>

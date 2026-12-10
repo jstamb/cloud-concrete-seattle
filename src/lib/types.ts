@@ -60,14 +60,24 @@ export interface Testimonial {
   rating: number;
 }
 
+export interface BlogListItem {
+  position: number;
+  name: string;
+  description: string;
+  url?: string;
+}
+
 export interface BlogPost {
   title: string;
   slug: string;
   category: string;
   date: string;
+  dateISO?: string;
   excerpt: string;
   content: string;
   author: string;
+  faqs?: FAQ[];
+  listItems?: BlogListItem[];
 }
 
 export interface FAQ {

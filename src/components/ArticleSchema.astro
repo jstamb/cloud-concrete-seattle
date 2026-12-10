@@ -6,9 +6,11 @@ interface Props {
   excerpt: string;
   imageUrl: string;
   datePublished: string;
+  dateModified?: string;
+  url?: string;
 }
 
-const { title, excerpt, imageUrl, datePublished } = Astro.props;
+const { title, excerpt, imageUrl, datePublished, dateModified, url } = Astro.props;
 
 const schema = {
   "@context": "https://schema.org",
@@ -17,6 +19,8 @@ const schema = {
   "description": excerpt,
   "image": imageUrl,
   "datePublished": datePublished,
+  ...(dateModified ? { "dateModified": dateModified } : {}),
+  ...(url ? { "mainEntityOfPage": { "@type": "WebPage", "@id": url } } : {}),
   "author": {
     "@type": "Organization",
     "name": BUSINESS_NAME
