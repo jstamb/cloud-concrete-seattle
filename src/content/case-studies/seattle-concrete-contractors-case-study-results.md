@@ -24,7 +24,7 @@ We started with a thorough on-site assessment. Here's what we found and how we a
 - Provided detailed written estimate with no hidden fees
 
 ### The Work
-Our team completed the project in [X] days, which included:
+Our team completed the project on the schedule set in the written bid, which included:
 
 1. **Preparation** - Proper site prep to ensure quality results
 2. **Execution** - Skilled craftsmanship using quality materials
