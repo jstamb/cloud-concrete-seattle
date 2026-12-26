@@ -29,7 +29,7 @@ Cloud Concrete of Seattle is a licensed, bonded, and insured concrete contractor
 ## Contact Information
 
 - **Phone:** (206) 495-0997
-- **Website:** https://cloudconcreteseattle.com
+- **Website:** https://www.cloudconcreteseattle.com
 - **Address:** 823 Madison St. Unit 416, Seattle, WA 98104
 - **Hours:** Mon-Fri 7AM-6PM, Sat 8AM-4PM
 
@@ -67,15 +67,18 @@ A: A properly engineered and sealed concrete driveway should last 30-50 years in
 
 ## Sitemap
 
-- Homepage: https://cloudconcreteseattle.com/
-- Services: https://cloudconcreteseattle.com/services
-- Locations: https://cloudconcreteseattle.com/locations
-- About: https://cloudconcreteseattle.com/about
-- Contact: https://cloudconcreteseattle.com/contact
-- Blog: https://cloudconcreteseattle.com/blog
-- FAQ: https://cloudconcreteseattle.com/faq
+- Homepage: https://www.cloudconcreteseattle.com/
+- Services: https://www.cloudconcreteseattle.com/services/
+- Locations: https://www.cloudconcreteseattle.com/locations/
+- About: https://www.cloudconcreteseattle.com/about/
+- Contact: https://www.cloudconcreteseattle.com/contact/
+- Blog: https://www.cloudconcreteseattle.com/blog/
+- FAQ: https://www.cloudconcreteseattle.com/faq/
 
 ## Featured Guides
+
+- [Seattle Sidewalk Repair Rules for Property Owners](https://www.cloudconcreteseattle.com/blog/seattle-sidewalk-repair-responsibility/): Who must fix a cracked Seattle sidewalk, when SDOT pays, and the Street Use permit and tree-root rules
+- [Why Seattle Concrete Scales in a Freeze-Thaw Winter](https://www.cloudconcreteseattle.com/blog/seattle-concrete-scaling-deicers/): NRMCA rules for air-entrained 4,000 psi concrete, deicers to avoid, and how to stop surface scaling
 
 - [Top 6 Concrete Contractors in Seattle, WA (2026 Guide)](https://www.cloudconcreteseattle.com/blog/best-concrete-contractors-seattle): Ranked comparison of Seattle driveway, patio, and slab contractors with WA L&I verification, SDOT/SDCI permits, and 2026 costs
 - [Best Retaining Wall & Steep-Driveway Concrete Contractors in Seattle (2026)](https://www.cloudconcreteseattle.com/blog/best-retaining-wall-driveway-contractors-seattle): 2026 guide covering Seattle ECA steep-slope rules, 4-ft permit threshold, cast-in-place vs. block costs per linear foot, and top hillside contractors

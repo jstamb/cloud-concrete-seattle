@@ -312,6 +312,165 @@ export const FAQS: FAQ[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    title: "Seattle Sidewalk Repair Rules for Property Owners",
+    slug: "seattle-sidewalk-repair-responsibility",
+    category: "Seattle Local Guides",
+    date: "December 26, 2026",
+    dateISO: "2026-12-26",
+    excerpt: "Seattle makes the adjacent property owner keep the sidewalk safe. See when SDOT pays, when a Street Use permit is required, and the tree-root rule.",
+    author: "Cloud Concrete Staff",
+    content: `<p>A cracked sidewalk in front of a Seattle house is often the owner's job, not the City's. Seattle Municipal Code requires the owner of the adjacent property to keep that sidewalk in good repair and safe for public travel. That duty covers cracks, vegetation, snow, and ice. It does not cover every damaged panel. If a City-owned tree or other City infrastructure caused the damage, SDOT makes the repair.</p>
+<p>This guide uses two SDOT pages: <a href="https://www.seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/property-owners-responsibilities" rel="noopener">Property Owner Responsibilities</a> and the <a href="https://www.seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/sidewalk-repair-program" rel="noopener">Sidewalk Repair Program</a>. It is not a permit application. For the forms, start with our <a href="/blog/seattle-concrete-permits/">Seattle concrete permit guide</a>.</p>
+
+<h2>Who must keep the sidewalk safe</h2>
+<p>SDOT's property-owner page states the rule in plain terms. Adjacent property owners must keep sidewalks in good repair and safe for travel. That includes plants, snow, and ice, plus repairs when the walk is damaged. Snow and ice must not create a hazard. The same page says owners must repair cracks and other damage.</p>
+<p>Seattle has more than 2,100 miles of sidewalks and pathways. Those walks cover about 75 percent of city blocks. About 850 miles of streets still have no sidewalk. On blocks that do have a walk, the adjacent owner is the first person responsible for day-to-day safety.</p>
+<p>The duty is not the same as owning the concrete. The sidewalk sits in the public right-of-way. The City sets the standard. The adjacent owner maintains it unless a City cause shifts the repair to SDOT.</p>
+
+<h2>When SDOT pays for the repair</h2>
+<p>SDOT's Sidewalk Repair Program prioritizes City repairs in two cases. The first is a sidewalk next to City-owned property. The second is damage caused by a City-owned tree. If a City sewer line or other City infrastructure caused the break, the City repairs that damage too.</p>
+<p>Do not guess who owns the tree. Check the <a href="https://www.seattle.gov/transportation/projects-and-programs/programs/trees-and-landscaping-program/seattle-tree-inventory-map" rel="noopener">Seattle Tree Inventory map</a> before you cut roots or pour a new panel. A tree the City planted is maintained by the City. Other street trees are maintained by the abutting property owner.</p>
+<p>If the damage is from ordinary wear, a private tree, or a private improvement, plan on an owner-funded repair. Report a hazardous walk through SDOT's <a href="https://www.seattle.gov/transportation/permits-and-services/report-a-problem" rel="noopener">Find It, Fix It</a> tool so the City can inspect it. A report does not transfer the bill to the City when the cause is not City infrastructure.</p>
+
+<h2>Get a Street Use permit before you pour</h2>
+<p>You need a permit before you repair a sidewalk. SDOT says a new concrete sidewalk must meet current standards. That includes wheelchair ramps at street corners and proper drainage. The permit is how the City checks those standards before the concrete is covered.</p>
+<p>Pouring without a permit can force a second removal. The new panel may not match the ramp, the cross slope, or the drainage the inspector requires. Our <a href="/services/concrete-sidewalks/">sidewalk concrete service</a> is for private and permitted right-of-way work. We do not treat a public sidewalk patch as a no-permit driveway pour.</p>
+<p>A driveway that crosses the sidewalk is a separate duty. SDOT says property owners must keep the driveway so vehicles do not drive over the sidewalk. Building that driveway requires a Street Use Permit issued by the Seattle Department of Construction and Inspections. Curb cuts and right-of-way work are covered in the permit guide linked above.</p>
+
+<h2>Tree roots over 2 inches need an arborist first</h2>
+<p>Roots lift panels all over Seattle. The rule is specific. Before you prune a tree root greater than 2 inches in diameter, arrange for an SDOT Urban Forestry Arborist. Call 684-TREE (8733). Cutting a large root without that review can kill the tree and leave the panel heaved again.</p>
+<p>Street trees also have a clearance rule. Keep 8 feet of clearance above the sidewalk and 14 feet above the roadway. That is pruning, not a concrete repair, but a low limb is still a sidewalk hazard the adjacent owner must address when the tree is not City-maintained. Street-tree permits are listed on SDOT's <a href="https://www.seattle.gov/transportation/permits-and-services/permits/street-tree-permits" rel="noopener">street tree permit page</a>.</p>
+
+<h2>Snow, ice, and plants are part of the same duty</h2>
+<p>A sound panel can still be unsafe. SDOT requires owners to keep vegetation, snow, and ice from blocking or endangering the walk. Deicer choice matters on young concrete. Salt can scale a new surface. See <a href="/blog/seattle-concrete-scaling-deicers/">why Seattle concrete scales in a freeze-thaw winter</a> before you treat a new sidewalk or a new driveway apron.</p>
+<p>Do not block the walk with bins, signs, or construction material. SDOT's property-owner page also tells owners not to put signs or objects on the sidewalk, and not to wash leaves or debris into a storm drain.</p>
+
+<h2>What to do before you call a crew</h2>
+<ol>
+<li>Photograph the crack, the lift, and the nearest tree.</li>
+<li>Check the Seattle Tree Inventory. If the tree is City-owned, report it to SDOT instead of cutting roots.</li>
+<li>If a root over 2 inches must be pruned, call 684-TREE (8733) before any cut.</li>
+<li>Confirm whether the panel is in the public right-of-way. If it is, get the Street Use permit before concrete is ordered.</li>
+<li>Keep snow and ice off the walk while you wait. That duty does not pause for a permit.</li>
+</ol>
+<p>Private flatwork on your lot is a different job. A driveway, patio, or step that sits inside the property line is not an SDOT sidewalk panel. Those pours still need the right thickness, air entrainment, and drainage for a wet winter. Start with a <a href="/contact/">free on-site audit</a> or call (206) 495-0997 if the damaged concrete is on your property, not in the right-of-way.</p>
+
+<h2>Questions owners ask</h2>
+<h3>Does Seattle make the homeowner repair the sidewalk?</h3>
+<p>Yes, in most cases. Seattle Municipal Code requires the adjacent property owner to keep the sidewalk in good repair and safe for public travel. SDOT takes the repair when the walk is next to City-owned property or when City infrastructure, including a City-owned tree, caused the damage.</p>
+<h3>Do I need a permit to fix a sidewalk panel?</h3>
+<p>Yes. SDOT requires a permit before you repair a sidewalk. New concrete in the right-of-way must meet current standards, including wheelchair ramps at corners and proper drainage.</p>
+<h3>Can I cut the roots that lifted the panel?</h3>
+<p>Not if the root is greater than 2 inches in diameter, until an SDOT Urban Forestry Arborist has reviewed it. Call 684-TREE (8733). Check the Seattle Tree Inventory first so you know whether the tree is City-owned.</p>
+<h3>Who clears snow and ice from the sidewalk?</h3>
+<p>The adjacent property owner. SDOT says snow and ice must not pose a hazard, and vegetation must not block the walk. That duty is separate from who pays to replace a broken panel.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/property-owners-responsibilities" rel="noopener">SDOT, Property Owner Responsibilities</a>. Sidewalk repair duty, snow and ice, tree clearance, and driveway rules.</li>
+<li><a href="https://www.seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/sidewalk-repair-program" rel="noopener">SDOT, Sidewalk Repair Program</a>. When the City repairs, the permit rule, the 2-inch root rule, and the 684-TREE number.</li>
+<li><a href="https://www.seattle.gov/transportation/projects-and-programs/programs/trees-and-landscaping-program/seattle-tree-inventory-map" rel="noopener">SDOT, Seattle Tree Inventory map</a>.</li>
+</ul>`,
+    faqs: [
+      {
+        question: "Does Seattle make the homeowner repair the sidewalk?",
+        answer: "Yes, in most cases. Seattle Municipal Code requires the adjacent property owner to keep the sidewalk in good repair and safe for public travel. SDOT takes the repair when the walk is next to City-owned property or when City infrastructure, including a City-owned tree, caused the damage."
+      },
+      {
+        question: "Do I need a permit to fix a sidewalk panel?",
+        answer: "Yes. SDOT requires a permit before you repair a sidewalk. New concrete in the right-of-way must meet current standards, including wheelchair ramps at corners and proper drainage."
+      },
+      {
+        question: "Can I cut the roots that lifted the panel?",
+        answer: "Not if the root is greater than 2 inches in diameter, until an SDOT Urban Forestry Arborist has reviewed it. Call 684-TREE (8733). Check the Seattle Tree Inventory first so you know whether the tree is City-owned."
+      },
+      {
+        question: "Who clears snow and ice from the sidewalk?",
+        answer: "The adjacent property owner. SDOT says snow and ice must not pose a hazard, and vegetation must not block the walk. That duty is separate from who pays to replace a broken panel."
+      }
+    ]
+  },
+  {
+    title: "Why Seattle Concrete Scales in a Freeze-Thaw Winter",
+    slug: "seattle-concrete-scaling-deicers",
+    category: "Seattle Local Guides",
+    date: "December 26, 2026",
+    dateISO: "2026-12-26",
+    excerpt: "Surface scaling is freeze-thaw damage, not a bad broom finish. NRMCA CIP 2 sets the air, strength, curing, and deicer rules that stop it in Seattle.",
+    author: "Cloud Concrete Staff",
+    content: `<p>Scaling is the local flaking or peeling of a concrete surface. In a Seattle winter it usually starts after the first hard freeze, then gets worse where deicer water sits. It is not the same as a crack through the slab. The National Ready Mixed Concrete Association explains the mechanism in <a href="https://www.nrmca.org/wp-content/uploads/2021/01/02pr.pdf" rel="noopener">CIP 2, Scaling Concrete Surfaces</a>. Water in the surface pores freezes, expands, and pops off the paste. Deicing chemicals make that cycle happen more often because they keep the surface wet and raise the number of freeze-thaw cycles.</p>
+<p>Light scaling does not expose the coarse rock. Moderate scaling does, and it can remove 1/8 to 3/8 inch of surface mortar. Severe scaling goes deeper. A thin flake in year one is a warning, not a cosmetic stain.</p>
+
+<h2>What CIP 2 says causes it</h2>
+<p>NRMCA lists the common causes. The concrete had no air entrainment, or too little air. Strength was low. The mix was wrong for exterior exposure. Finishers worked the surface while bleed water was still there, or they overworked it. Curing was skipped. Deicers were used on new concrete. Poor drainage let salt water pond on the slab.</p>
+<p>Air entrainment is the main defense. The mix needs a network of tiny bubbles. Those bubbles give freezing water a place to expand. NRMCA's recommended total air content is 6 percent when the coarse aggregate is 3/4 inch or 1 inch. A lab report that says "air entrained" is not enough. Ask for the measured air on the delivery ticket.</p>
+<p>Strength follows the exposure. ACI 332, which CIP 2 cites, calls for 4,000 psi concrete where the surface stays wet, freezes, and sees deicers. If the surface is not continuously moist and deicers are not used, 3,500 psi is the figure CIP 2 quotes. A Seattle driveway, sidewalk, or exposed patio should be specified as the 4,000 psi case. Rain plus deicers is the normal winter, not the exception.</p>
+
+<h2>Finishing and curing mistakes that start the flake</h2>
+<p>CIP 2 is direct about the pour. Do not finish while bleed water is on the surface. Do not add water to the surface to make troweling easier. Do not overwork the paste. A broom finish is enough for most exterior flatwork. A hard steel-trowel finish on an exterior slab can seal the surface and trap water where freeze-thaw will flake it.</p>
+<p>Slump should stay in the 3 to 5 inch range unless the mix is designed otherwise. Extra water on site lowers strength and raises the chance of scaling. If the truck needs water, the ticket should record it.</p>
+<p>Cure the slab. CIP 2 names a pigmented liquid membrane-forming compound, or wet burlap covered with plastic. Curing keeps the surface from drying out before the paste gains strength. A slab that looks finished at the end of the day is not finished if curing was skipped.</p>
+<p>Our <a href="/services/concrete-driveways/">driveway</a> and <a href="/services/concrete-patios/">patio</a> specs use air-entrained concrete for this climate. The field checks are the air content, the water added on site, and the cure. Those three items decide whether the surface survives the first winter.</p>
+
+<h2>Which deicers CIP 2 allows</h2>
+<p>Do not use a deicer on new concrete in its first winter. CIP 2 says to use clean sand for traction instead. After that first winter, calcium chloride and sodium chloride are the deicers NRMCA calls acceptable. Never use ammonium sulfate, ammonium nitrate, or magnesium-based salts. Those products attack the paste even when the concrete was mixed correctly.</p>
+<p>Seattle owners also have a sidewalk duty. SDOT requires the adjacent property owner to keep snow and ice from becoming a hazard. That rule is on the <a href="https://www.seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/property-owners-responsibilities" rel="noopener">property-owner responsibilities page</a>. Sand meets the traction need on new concrete. A chloride deicer on a first-winter apron can start the flake CIP 2 describes. Who must clear the public walk is covered in <a href="/blog/seattle-sidewalk-repair-responsibility/">Seattle sidewalk repair rules</a>.</p>
+<p>Drainage makes deicers worse. CIP 2 notes that poor drainage, which lets salt solutions accumulate, increases the severity of scaling. Pitch the slab so meltwater leaves. A low spot at a garage door will collect every deicer you apply.</p>
+
+<h2>A sealer is not a substitute for air</h2>
+<p>A breathable silane or siloxane sealer reduces how much water and salt enter the surface. CIP 2 says to apply it in late summer, with a few dry days, so the slab is not saturated. Reapply on the schedule the product states. A film-forming sealer that traps moisture can make scaling worse. We cover product choice on the <a href="/services/concrete-sealing/">concrete sealing</a> page.</p>
+<p>Sealer cannot add the air bubbles the mix never had. If a core or the delivery ticket shows no air entrainment, plan on a surface that will keep scaling. A sealer only slows the water. It does not fix the paste.</p>
+
+<h2>When a repair is worth doing</h2>
+<p>CIP 2 says to repair scaling only if the base concrete is sound. The repair material will not match the color of the old slab. If the flake is light and the slab is still sound, remove loose material, correct the drainage, and seal. If the surface has lost more than the paste and the rock is loose, a thin skim will fail the next winter. Replacement of the affected area is the honest fix.</p>
+<p>Do not cover active scaling with a decorative coating and call it restored. The freeze will push that coating off with the next layer of paste.</p>
+
+<h2>A practical winter checklist</h2>
+<ol>
+<li>Specify air-entrained concrete at about 6 percent total air for 3/4-inch or 1-inch rock, and 4,000 psi where the slab stays wet and sees deicers.</li>
+<li>Keep slump at 3 to 5 inches. Record any water added on site.</li>
+<li>Broom the surface. Do not finish bleed water back into the paste.</li>
+<li>Cure with a pigmented membrane compound or wet burlap and plastic.</li>
+<li>Use sand, not deicer, the first winter. After that, avoid ammonium and magnesium salts.</li>
+<li>Seal with a breathable silane or siloxane in late summer, then keep meltwater from ponding.</li>
+</ol>
+<p>If an existing slab is already flaking, send photos and the original delivery ticket if you have it. We can tell you whether the base is sound enough to repair. Call (206) 495-0997 or <a href="/contact/">request a free on-site audit</a>.</p>
+
+<h2>Questions about scaling</h2>
+<h3>What is concrete scaling?</h3>
+<p>Scaling is local flaking or peeling of the surface. NRMCA CIP 2 says light scaling does not expose coarse aggregate. Moderate scaling does, and it can remove 1/8 to 3/8 inch of surface mortar. It is freeze-thaw damage, often made worse by deicers.</p>
+<h3>How much air should exterior concrete have?</h3>
+<p>CIP 2 recommends 6 percent total air content when the coarse aggregate is 3/4 inch or 1 inch. The bubbles give freezing water room to expand. A mix with no air entrainment is the most common cause of scaling.</p>
+<h3>Which deicers should I avoid?</h3>
+<p>Do not use any deicer the first winter. Use clean sand for traction. Later, CIP 2 calls calcium chloride and sodium chloride acceptable. Never use ammonium sulfate, ammonium nitrate, or magnesium-based salts.</p>
+<h3>Can I patch scaled concrete?</h3>
+<p>Only if the base is sound. CIP 2 warns that the repair will not match the color. If the rock is loose or the flake is deep, replace the damaged area instead of skimming it.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.nrmca.org/wp-content/uploads/2021/01/02pr.pdf" rel="noopener">NRMCA CIP 2, Scaling Concrete Surfaces</a> (2020). Air content, 3,500 and 4,000 psi guidance, finishing, curing, deicers, and repair limits. Cites ACI 201.2R and ACI 332.</li>
+<li><a href="https://www.seattle.gov/transportation/projects-and-programs/programs/maintenance-and-paving/property-owners-responsibilities" rel="noopener">SDOT, Property Owner Responsibilities</a>. Snow and ice must not pose a hazard on the sidewalk.</li>
+</ul>`,
+    faqs: [
+      {
+        question: "What is concrete scaling?",
+        answer: "Scaling is local flaking or peeling of the surface. NRMCA CIP 2 says light scaling does not expose coarse aggregate. Moderate scaling does, and it can remove 1/8 to 3/8 inch of surface mortar. It is freeze-thaw damage, often made worse by deicers."
+      },
+      {
+        question: "How much air should exterior concrete have?",
+        answer: "CIP 2 recommends 6 percent total air content when the coarse aggregate is 3/4 inch or 1 inch. The bubbles give freezing water room to expand. A mix with no air entrainment is the most common cause of scaling."
+      },
+      {
+        question: "Which deicers should I avoid?",
+        answer: "Do not use any deicer the first winter. Use clean sand for traction. Later, CIP 2 calls calcium chloride and sodium chloride acceptable. Never use ammonium sulfate, ammonium nitrate, or magnesium-based salts."
+      },
+      {
+        question: "Can I patch scaled concrete?",
+        answer: "Only if the base is sound. CIP 2 warns that the repair will not match the color. If the rock is loose or the flake is deep, replace the damaged area instead of skimming it."
+      }
+    ]
+  },
+  {
     title: "Top 6 Concrete Contractors in Seattle, WA (2026 Driveways, Patios & Slabs Guide)",
     slug: "best-concrete-contractors-seattle",
     category: "Seattle Local Guides",
@@ -1059,6 +1218,8 @@ export const BLOG_POSTS: BlogPost[] = [
 
 // Blog images mapping
 export const BLOG_IMAGES: Record<string, string> = {
+  'seattle-sidewalk-repair-responsibility': '/images/concrete-12.jpeg',
+  'seattle-concrete-scaling-deicers': '/images/concrete-18.jpeg',
   'best-concrete-contractors-seattle': '/images/concrete-101.jpeg',
   'best-retaining-wall-driveway-contractors-seattle': '/images/concrete-102.jpeg',
   'concrete-driveway-cost-seattle': '/images/concrete-50.jpeg',

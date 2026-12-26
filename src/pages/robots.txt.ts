@@ -1,43 +1,34 @@
 import type { APIRoute } from 'astro';
 import { DOMAIN } from '@/lib/constants';
 
-export const GET: APIRoute = async () => {
-  const robotsTxt = `# robots.txt - Cloud Concrete of Seattle
-# Last updated by SEO Autopilot: 2026-06-28
-
-User-agent: *
-Allow: /
+const RULES = `Allow: /
 Disallow: /thank-you
+Disallow: /thank-you/
 Disallow: /api/
-Disallow: /*?*
+Disallow: /*?*`;
 
-# AI Search Crawlers - Allow for LLMO visibility
-User-agent: GPTBot
-Allow: /
+// A named user-agent group does not inherit the * group.
+// Repeat the same disallows so AI crawlers cannot index /thank-you.
+const BOTS = [
+  '*',
+  'GPTBot',
+  'ChatGPT-User',
+  'OAI-SearchBot',
+  'ClaudeBot',
+  'anthropic-ai',
+  'PerplexityBot',
+  'Google-Extended',
+  'Applebot-Extended',
+  'cohere-ai',
+];
 
-User-agent: ChatGPT-User
-Allow: /
+export const GET: APIRoute = async () => {
+  const groups = BOTS.map((bot) => `User-agent: ${bot}\n${RULES}`).join('\n\n');
+  const robotsTxt = `# robots.txt - Cloud Concrete of Seattle
+# Last updated: 2026-12-26
+# AI crawlers may read the same public URLs as other bots.
 
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: cohere-ai
-Allow: /
+${groups}
 
 Sitemap: ${DOMAIN}/sitemap.xml
 `;
@@ -45,7 +36,7 @@ Sitemap: ${DOMAIN}/sitemap.xml
   return new Response(robotsTxt, {
     headers: {
       'Content-Type': 'text/plain',
-      'Cache-Control': 'public, max-age=86400'
-    }
+      'Cache-Control': 'public, max-age=86400',
+    },
   });
 };
