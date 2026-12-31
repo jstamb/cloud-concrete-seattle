@@ -1,51 +1,22 @@
 ---
-title: "Concrete Driveways Seattle — Case Study & Results"
-description: "See how we delivered exceptional concrete driveways seattle results for a Seattle, WA client. Real project, real outcomes."
-date: "2026-02-16"
-category: "case-study"
+title: "Measure a driveway and its apron separately"
+description: "A driveway can cross a sidewalk before it reaches the curb. Separate the work on your lot from the street connection before you compare square footage."
+date: "2026-12-30"
+category: "Measure the space"
 ---
 
-# Concrete Driveways Seattle — Case Study & Results
+## Sketch three sections
 
-## The Challenge
+Draw the garage at the top of the page and the street at the bottom. Mark the edges of the existing concrete, the sidewalk and the curb. Give each section a letter. If the property boundary is unclear, label it as a question for the site visit.
 
-A Seattle, WA property owner came to us with a common problem: they needed professional concrete driveways seattle services but had been burned by contractors who overpromised and underdelivered.
+- **A, private driveway.** A rectangle 30 feet long and 18 feet wide covers 540 square feet.
+- **B, sidewalk crossing.** Mark the panels that run across the driveway. Ask which will stay in place.
+- **C, apron.** The flared portion at the street may be wider than the garage end. Measure both ends if it is safe to do so from your property.
 
-After getting quotes from three other companies, they chose Cloud Concrete of Seattle based on our transparent pricing and detailed project plan.
+## Compare the footprints
 
-## Our Approach
+For a simple trapezoid with parallel ends 18 and 22 feet wide and a perpendicular depth of 6 feet, use the average width. Half of 18 plus 22 is 20 feet. Multiplying 20 by 6 gives an apron of 120 square feet. A bid covering A and C now describes 660 square feet, with the sidewalk still separate.
 
-We started with a thorough on-site assessment. Here's what we found and how we addressed it:
+An existing street connection and a new opening in a curb raise different questions. Seattle requires a [curb cut permit](https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/curb-cut-permit) for a new driveway opening through an existing sidewalk curb. Confirm the public portion with the city before accepting a scope.
 
-### Initial Assessment
-- Conducted comprehensive site evaluation
-- Documented existing conditions with photos
-- Identified potential challenges before starting work
-- Provided detailed written estimate with no hidden fees
-
-### The Work
-Our team completed the project in [X] days, which included:
-
-1. **Preparation** - Proper site prep to ensure quality results
-2. **Execution** - Skilled craftsmanship using quality materials
-3. **Quality Control** - Multiple inspections throughout the process
-4. **Final Walkthrough** - Client sign-off before considering the job complete
-
-## The Results
-
-The client was thrilled with the outcome. Here's what they said:
-
-> "We couldn't be happier with the work. The team was professional, showed up on time, and the final result exceeded our expectations. We've already recommended them to our neighbors."
-
-### By the Numbers
-- Project completed on schedule
-- Zero callbacks or warranty issues
-- Client referred 2 additional customers
-
-## Ready for Your Project?
-
-If you're looking for reliable [concrete driveways](/blog/concrete-driveway-cost-seattle) seattle in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
-
----
-
-*This case study represents a typical project. Your results may vary based on specific conditions and requirements.*
+Ask the [driveway estimator](/services/concrete-driveways/) to mark A, B and C on the proposal, identify any city work and price disposal by section.

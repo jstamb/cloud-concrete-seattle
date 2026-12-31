@@ -1,51 +1,22 @@
 ---
-title: "Concrete Contractor Seattle — Case Study & Results"
-description: "See how we delivered exceptional concrete contractor seattle results for a Seattle, WA client. Real project, real outcomes."
-date: "2026-02-16"
-category: "case-study"
+title: "Plan access for a backyard concrete pour"
+description: "A short route to a patio may have a narrow gate, a turn or a low overhang. Record the tightest points so crews can price access before they arrive."
+date: "2026-12-30"
+category: "Plan the work"
 ---
 
-# Concrete Contractor Seattle — Case Study & Results
+## Walk the route from the street
 
-## The Challenge
+Sketch the route from a potential staging area to the back of the house. Note the number of turns, steps, changes in height and surfaces that need protection. Photograph the route in both directions from a safe position.
 
-A Seattle, WA property owner came to us with a common problem: they needed professional concrete contractor seattle services but had been burned by contractors who overpromised and underdelivered.
+Measure the actual clear opening of the gate. A nominal 42-inch gate might leave 37 inches between the hinge and latch. A wider stretch of side yard beyond it cannot change that narrow point.
 
-After getting quotes from three other companies, they chose Cloud Concrete of Seattle based on our transparent pricing and detailed project plan.
+## Ask the estimator to compare two options
 
-## Our Approach
+**Through the side yard.** Will the proposed equipment fit through the opening and turn at the corner? Ask what needs to be removed, what will protect the path and who puts the fence back.
 
-We started with a thorough on-site assessment. Here's what we found and how we addressed it:
+**Delivery from the front.** If the crew proposes pumping, ask where the equipment would stand, what access it needs, whether street use needs approval and who covers setup and cleanup. Let the contractor assess overhead obstacles and utility clearances.
 
-### Initial Assessment
-- Conducted comprehensive site evaluation
-- Documented existing conditions with photos
-- Identified potential challenges before starting work
-- Provided detailed written estimate with no hidden fees
+## Put access costs on the estimate
 
-### The Work
-Our team completed the project in [X] days, which included:
-
-1. **Preparation** - Proper site prep to ensure quality results
-2. **Execution** - Skilled craftsmanship using quality materials
-3. **Quality Control** - Multiple inspections throughout the process
-4. **Final Walkthrough** - Client sign-off before considering the job complete
-
-## The Results
-
-The client was thrilled with the outcome. Here's what they said:
-
-> "We couldn't be happier with the work. The team was professional, showed up on time, and the final result exceeded our expectations. We've already recommended them to our neighbors."
-
-### By the Numbers
-- Project completed on schedule
-- Zero callbacks or warranty issues
-- Client referred 2 additional customers
-
-## Ready for Your Project?
-
-If you're looking for reliable concrete contractor seattle in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
-
----
-
-*This case study represents a typical project. Your results may vary based on specific conditions and requirements.*
+Ask for a separate amount for each delivery method alongside the same [patio footprint](/case-studies/seattle-concrete-patio-case-study-results/). Include gate work, surface protection, equipment and restoration. Mark any assumptions the crew still needs to verify during its [free site visit](/contact/).

@@ -4,18 +4,19 @@ const pathnames = pathname.split('/').filter((x) => x);
 ---
 
 {pathnames.length > 0 && (
-  <nav class="container mx-auto px-4 py-4 text-xs font-black uppercase tracking-widest text-slate-400">
-    <ul class="flex items-center space-x-2">
+  <nav aria-label="Breadcrumb" class="container mx-auto px-4 py-4 text-xs font-black uppercase tracking-widest text-slate-400">
+    <ul class="flex flex-wrap items-center gap-2">
       <li>
         <a href="/" class="hover:text-brand-primary">Home</a>
       </li>
       {pathnames.map((value, index) => {
+        if (index === 1 && pathnames[0] === 'blog' && value === 'category') return null;
         const last = index === pathnames.length - 1;
-        const to = `/${pathnames.slice(0, index + 1).join('/')}`;
-        const label = value.replace(/-/g, ' ');
+        const to = `/${pathnames.slice(0, index + 1).join('/')}/`;
+        const label = value === 'case-studies' ? 'Project planning' : value.replace(/-/g, ' ');
 
         return (
-          <li class="flex items-center space-x-2">
+          <li class="flex min-w-0 items-center gap-2 [overflow-wrap:anywhere]">
             <span class="text-slate-300">/</span>
             {last ? (
               <span class="text-brand-primary">{label}</span>

@@ -1,51 +1,24 @@
 ---
-title: "Concrete Contractors Seattle — Case Study & Results"
-description: "See how we delivered exceptional concrete contractors seattle results for a Seattle, WA client. Real project, real outcomes."
-date: "2026-02-16"
-category: "case-study"
+title: "Check the business named on a concrete quote"
+description: "Match the estimate, contractor registration and payment instructions before you sign. Keep the same information for any subcontracted work."
+date: "2026-12-30"
+category: "Compare estimates"
 ---
 
-# Concrete Contractors Seattle — Case Study & Results
+## Collect the names in writing
 
-## The Challenge
+The name on a website can differ from the name on a contract. Ask which business will sign the proposal, which crew will do the work and who will handle a warranty request.
 
-A Seattle, WA property owner came to us with a common problem: they needed professional concrete contractors seattle services but had been burned by contractors who overpromised and underdelivered.
+For a Cloud Concrete of Seattle quote, look for **Nothing Too Big Concrete** and Washington registration **NOTHITB775KE**. Confirm the name and number on your actual proposal. Ask about any difference before you authorize a payment.
 
-After getting quotes from three other companies, they chose Cloud Concrete of Seattle based on our transparent pricing and detailed project plan.
+## Check the state record
 
-## Our Approach
+1. Open [Washington L&I Verify](https://secure.lni.wa.gov/verify/) and search by the exact registration number.
+2. Compare the business name and current status with your proposal. Review the available bond, insurance and workers’ compensation information.
+3. Record the date of your check. If another business will perform part of the work, ask who it is and check its record separately.
 
-We started with a thorough on-site assessment. Here's what we found and how we addressed it:
+A current registration answers a different question from whether a crew has completed a job like yours. Ask for a reference for the same kind of finish, access constraint or drainage problem.
 
-### Initial Assessment
-- Conducted comprehensive site evaluation
-- Documented existing conditions with photos
-- Identified potential challenges before starting work
-- Provided detailed written estimate with no hidden fees
+## Keep a short job file
 
-### The Work
-Our team completed the project in [X] days, which included:
-
-1. **Preparation** - Proper site prep to ensure quality results
-2. **Execution** - Skilled craftsmanship using quality materials
-3. **Quality Control** - Multiple inspections throughout the process
-4. **Final Walkthrough** - Client sign-off before considering the job complete
-
-## The Results
-
-The client was thrilled with the outcome. Here's what they said:
-
-> "We couldn't be happier with the work. The team was professional, showed up on time, and the final result exceeded our expectations. We've already recommended them to our neighbors."
-
-### By the Numbers
-- Project completed on schedule
-- Zero callbacks or warranty issues
-- Client referred 2 additional customers
-
-## Ready for Your Project?
-
-If you're looking for reliable concrete contractors seattle in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
-
----
-
-*This case study represents a typical project. Your results may vary based on specific conditions and requirements.*
+Save the proposal, the work drawing, written changes, payment receipts and the warranty contact in one place. Before work begins, agree on who can approve extra costs. Use this [bid comparison example](/case-studies/concrete-companies-seattle-case-study-results/) for missing line items and the [state hiring checklist](https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step) for additional checks.

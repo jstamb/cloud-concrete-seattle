@@ -1,51 +1,28 @@
 ---
-title: "Concrete Companies Seattle — Case Study & Results"
-description: "See how we delivered exceptional concrete companies in seattle results for a Seattle, WA client. Real project, real outcomes."
-date: "2026-02-16"
-category: "case-study"
+title: "Compare two concrete bids line by line"
+description: "A lower total can leave demolition, hauling or cleanup to the owner. Reconcile the scope before you calculate the difference."
+date: "2026-12-30"
+category: "Compare estimates"
 ---
 
-# Concrete Companies Seattle — Case Study & Results
+## Start with one drawing
 
-## The Challenge
+Both companies need the same measurements and the same finish description. Mark the parts that stay. If a contractor measures a different area, ask them to show the difference on your drawing before comparing prices.
 
-A Seattle, WA property owner came to us with a common problem: they needed professional concrete companies in seattle services but had been burned by contractors who overpromised and underdelivered.
+## Reconcile the missing items
 
-After getting quotes from three other companies, they chose Cloud Concrete of Seattle based on our transparent pricing and detailed project plan.
+In this example, the first proposal includes demolition and disposal for a 540-square-foot driveway. The second proposal shows the same 540 square feet of new concrete but lists removal by the owner.
 
-## Our Approach
+Suppose the second proposal is $900 lower. A separate written removal quote for $1,150 would put it $250 above the first proposal before any other differences. Those figures illustrate the arithmetic only. Substitute amounts from your own bids.
 
-We started with a thorough on-site assessment. Here's what we found and how we addressed it:
+Copy these lines into your estimate notes. Mark each as included, excluded or still to be priced.
 
-### Initial Assessment
-- Conducted comprehensive site evaluation
-- Documented existing conditions with photos
-- Identified potential challenges before starting work
-- Provided detailed written estimate with no hidden fees
+1. Removal, hauling and disposal of the old surface.
+2. Excavation and base work, including the rate for unexpected conditions.
+3. Concrete area, edges, finish, joints and any specified reinforcement.
+4. Access, delivery, public permits and inspection coordination.
+5. Protection, cleanup, restoration and written warranty terms.
 
-### The Work
-Our team completed the project in [X] days, which included:
+## Ask for a revised total
 
-1. **Preparation** - Proper site prep to ensure quality results
-2. **Execution** - Skilled craftsmanship using quality materials
-3. **Quality Control** - Multiple inspections throughout the process
-4. **Final Walkthrough** - Client sign-off before considering the job complete
-
-## The Results
-
-The client was thrilled with the outcome. Here's what they said:
-
-> "We couldn't be happier with the work. The team was professional, showed up on time, and the final result exceeded our expectations. We've already recommended them to our neighbors."
-
-### By the Numbers
-- Project completed on schedule
-- Zero callbacks or warranty issues
-- Client referred 2 additional customers
-
-## Ready for Your Project?
-
-If you're looking for reliable concrete companies in seattle in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
-
----
-
-*This case study represents a typical project. Your results may vary based on specific conditions and requirements.*
+Attach the same sketch to both proposals. Request the final amount including applicable taxes and list every remaining allowance. Then check [who will sign and perform the work](/case-studies/concrete-contractors-seattle-case-study-results/). Washington Labor & Industries also provides a [step-by-step hiring guide](https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step).

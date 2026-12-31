@@ -31,7 +31,7 @@ const description = `Read all our articles about ${categoryTitle}. Expert concre
   <div class="pb-32">
     <div class="bg-brand-dark py-24 text-white">
       <div class="container mx-auto px-4 text-center">
-        <a href="/blog" class="text-brand-secondary font-black uppercase tracking-widest text-xs mb-4 inline-block hover:underline">&larr; Back to all posts</a>
+        <a href="/blog/" class="text-brand-secondary font-black uppercase tracking-widest text-xs mb-4 inline-block hover:underline">&larr; Back to all posts</a>
         <h1 class="text-5xl md:text-7xl font-black mb-6">{categoryTitle}</h1>
         <p class="text-xl text-slate-400 max-w-2xl mx-auto font-medium">Deep dives and expert insights into {categoryTitle.toLowerCase()}.</p>
       </div>
@@ -52,10 +52,10 @@ const description = `Read all our articles about ${categoryTitle}. Expert concre
               <div class="p-8 flex-grow">
                 <p class="text-xs font-bold text-slate-400 mb-3 uppercase tracking-widest">{post.date} &bull; By {post.author}</p>
                 <h2 class="text-2xl font-black text-brand-dark mb-4 leading-tight group-hover:text-brand-primary transition-colors">
-                  <a href={`/blog/${post.slug}`}>{post.title}</a>
+                  <a href={`/blog/${post.slug}/`}>{post.title}</a>
                 </h2>
                 <p class="text-slate-600 font-medium mb-6 line-clamp-3">{post.excerpt}</p>
-                <a href={`/blog/${post.slug}`} class="inline-flex items-center gap-2 text-brand-primary font-black uppercase tracking-widest text-sm">
+                <a href={`/blog/${post.slug}/`} class="inline-flex items-center gap-2 text-brand-primary font-black uppercase tracking-widest text-sm">
                   Read Article <span>&rarr;</span>
                 </a>
               </div>
@@ -65,7 +65,7 @@ const description = `Read all our articles about ${categoryTitle}. Expert concre
       ) : (
         <div class="text-center py-20">
           <h3 class="text-2xl font-black text-slate-400">No posts found in this category yet.</h3>
-          <a href="/blog" class="text-brand-primary font-black uppercase tracking-widest text-sm mt-8 inline-block">View All Posts</a>
+          <a href="/blog/" class="text-brand-primary font-black uppercase tracking-widest text-sm mt-8 inline-block">View All Posts</a>
         </div>
       )}
     </div>

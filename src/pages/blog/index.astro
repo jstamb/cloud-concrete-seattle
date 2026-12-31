@@ -8,6 +8,7 @@ const description = "Expert tips, design inspiration, and local Seattle guides f
 
 // Extract unique categories
 const categories = Array.from(new Set(BLOG_POSTS.map(p => p.category)));
+const categoryUrl = (category: string) => `/blog/category/${category.toLowerCase().replace(/ /g, '-')}/`;
 ---
 
 <BaseLayout title={title} description={description}>
@@ -40,10 +41,10 @@ const categories = Array.from(new Set(BLOG_POSTS.map(p => p.category)));
                 <div class="p-8 flex-grow">
                   <p class="text-[10px] font-bold text-slate-400 mb-3 uppercase tracking-widest">{post.date} &bull; By {post.author}</p>
                   <h2 class="text-2xl font-black text-brand-dark mb-4 leading-tight group-hover:text-brand-primary transition-colors">
-                    <a href={`/blog/${post.slug}`}>{post.title}</a>
+                    <a href={`/blog/${post.slug}/`}>{post.title}</a>
                   </h2>
                   <p class="text-slate-600 font-medium mb-6 line-clamp-3 text-sm">{post.excerpt}</p>
-                  <a href={`/blog/${post.slug}`} class="inline-flex items-center gap-2 text-brand-primary font-black uppercase tracking-widest text-xs">
+                  <a href={`/blog/${post.slug}/`} class="inline-flex items-center gap-2 text-brand-primary font-black uppercase tracking-widest text-xs">
                     Read Full Guide <span>&rarr;</span>
                   </a>
                 </div>
@@ -59,7 +60,7 @@ const categories = Array.from(new Set(BLOG_POSTS.map(p => p.category)));
               {categories.map(cat => (
                 <li>
                   <a
-                    href={`/blog/category/${cat.toLowerCase().replace(/ /g, '-')}`}
+                    href={categoryUrl(cat)}
                     class="text-slate-400 hover:text-white font-bold flex items-center justify-between text-sm group"
                   >
                     {cat}
@@ -74,7 +75,7 @@ const categories = Array.from(new Set(BLOG_POSTS.map(p => p.category)));
             <h4 class="text-xl font-black mb-4 leading-tight">Need a Project Quote?</h4>
             <p class="text-white/80 text-sm font-medium mb-8">Our estimators are currently serving Ballard, Fremont, and Queen Anne today.</p>
             <a
-              href="/contact"
+              href="/contact/"
               class="block text-center bg-brand-dark text-white py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:scale-105 transition-all"
             >
               Book Inspection

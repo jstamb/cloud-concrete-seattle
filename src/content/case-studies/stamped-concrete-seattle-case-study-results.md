@@ -1,51 +1,26 @@
 ---
-title: "Stamped Concrete Seattle — Case Study & Results"
-description: "See how we delivered exceptional affordable stamped concrete seattle wa results for a Seattle, WA client. Real project, real outcomes."
-date: "2026-02-16"
-category: "case-study"
+title: "Choose a stamped finish using a sample panel"
+description: "Compare texture, joints, color and sealer on a physical sample before you approve a large decorative surface."
+date: "2026-12-30"
+category: "Plan the work"
 ---
 
-# Stamped Concrete Seattle — Case Study & Results
+## Look at the same sample twice
 
-## The Challenge
+Choose a sample that shows the pattern you are considering, including a joint and an edge. View it outdoors in daylight and again in shade. Ask which parts of the sample are sealed and how the appearance changes when wet.
 
-A Seattle, WA property owner came to us with a common problem: they needed professional affordable stamped concrete seattle wa services but had been burned by contractors who overpromised and underdelivered.
+A phone photo can help identify a pattern. Keep a sample code or a written finish description as the reference for the final choice.
 
-After getting quotes from three other companies, they chose Cloud Concrete of Seattle based on our transparent pricing and detailed project plan.
+## Try the pattern against a real edge
 
-## Our Approach
+For a 12-foot-wide patio, a 1-foot border down each side leaves a 10-foot field. If a pattern repeats every 3 feet in that direction, three complete repeats leave 1 foot to distribute. Ask for a sketch showing the cuts, the starting line and how joints will cross the field.
 
-We started with a thorough on-site assessment. Here's what we found and how we addressed it:
+This is a layout example. The stamp set and joint plan for your slab determine the final arrangement.
 
-### Initial Assessment
-- Conducted comprehensive site evaluation
-- Documented existing conditions with photos
-- Identified potential challenges before starting work
-- Provided detailed written estimate with no hidden fees
+## Record the finish agreement
 
-### The Work
-Our team completed the project in [X] days, which included:
+- Write down the pattern name, base color, accent color and border width.
+- Ask how the crew will address wet footing at steps and doors, and how to maintain the chosen surface.
+- Confirm whether the initial sealer, sample work and future resealing are included in the price.
 
-1. **Preparation** - Proper site prep to ensure quality results
-2. **Execution** - Skilled craftsmanship using quality materials
-3. **Quality Control** - Multiple inspections throughout the process
-4. **Final Walkthrough** - Client sign-off before considering the job complete
-
-## The Results
-
-The client was thrilled with the outcome. Here's what they said:
-
-> "We couldn't be happier with the work. The team was professional, showed up on time, and the final result exceeded our expectations. We've already recommended them to our neighbors."
-
-### By the Numbers
-- Project completed on schedule
-- Zero callbacks or warranty issues
-- Client referred 2 additional customers
-
-## Ready for Your Project?
-
-If you're looking for reliable affordable stamped concrete seattle wa in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
-
----
-
-*This case study represents a typical project. Your results may vary based on specific conditions and requirements.*
+Compare [stamped concrete](/services/stamped-concrete/) with a [broom finish](/services/broom-finish-concrete/) using the same area, edge work and access assumptions.

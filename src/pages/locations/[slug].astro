@@ -85,7 +85,7 @@ const description = `Looking for a concrete contractor in ${location.name}, Seat
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mb-16">
             {SERVICES.map(service => (
               <a
-                href={`/${service.slug}-${location.slug}`}
+                href={`/${service.slug}-${location.slug}/`}
                 class="group p-4 bg-white border border-slate-100 rounded-xl shadow-sm hover:shadow-lg hover:border-brand-primary/20 transition-all duration-300 flex flex-col h-full"
               >
                 <div class="flex items-center gap-2 mb-2">
@@ -121,7 +121,7 @@ const description = `Looking for a concrete contractor in ${location.name}, Seat
               <h4 class="text-xs font-black mb-4 uppercase tracking-[0.2em] text-brand-secondary">Nearby Hubs</h4>
               <div class="grid grid-cols-1 gap-2">
                 {NEIGHBORHOODS.filter(n => n.slug !== location.slug).slice(0, 8).map(n => (
-                  <a href={`/locations/${n.slug}`} class="text-[10px] font-black uppercase tracking-widest text-slate-400 hover:text-white transition-all">
+                  <a href={`/locations/${n.slug}/`} class="text-[10px] font-black uppercase tracking-widest text-slate-400 hover:text-white transition-all">
                     Concrete in {n.name} &rarr;
                   </a>
                 ))}

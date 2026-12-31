@@ -1,51 +1,26 @@
 ---
-title: "Concrete Seattle — Case Study & Results"
-description: "See how we delivered exceptional concrete seattle wa results for a Seattle, WA client. Real project, real outcomes."
-date: "2026-02-16"
-category: "case-study"
+title: "Measure a walkway with a turn and a landing"
+description: "An L-shaped path can include the same corner twice. Use a simple sketch to check the area before comparing an estimate."
+date: "2026-12-30"
+category: "Measure the space"
 ---
 
-# Concrete Seattle — Case Study & Results
+## Count the corner once
 
-## The Challenge
+Imagine two straight runs that overlap at the turn. One is 24 feet long and the other is 12 feet long. Both are 4 feet wide. You measured the outside lengths all the way to the ends.
 
-A Seattle, WA property owner came to us with a common problem: they needed professional concrete seattle wa services but had been burned by contractors who overpromised and underdelivered.
+- The long rectangle covers 24 × 4 = 96 square feet.
+- The short rectangle covers 12 × 4 = 48 square feet.
+- Both measurements include the same 4-by-4 corner. Deduct 16 square feet.
 
-After getting quotes from three other companies, they chose Cloud Concrete of Seattle based on our transparent pricing and detailed project plan.
+The L-shaped footprint covers **128 square feet**. If the second measurement started at the inside edge of the first run, the rectangles already meet edge to edge. There is nothing to deduct.
 
-## Our Approach
+## Add a door landing
 
-We started with a thorough on-site assessment. Here's what we found and how we addressed it:
+A separate 5-by-4-foot landing adds 20 square feet, bringing the sample to 148. Show exactly where the path ends and the landing begins. Ask whether the quote also covers changes to steps or transitions to an existing slab.
 
-### Initial Assessment
-- Conducted comprehensive site evaluation
-- Documented existing conditions with photos
-- Identified potential challenges before starting work
-- Provided detailed written estimate with no hidden fees
+## Separate the sidewalk at the street
 
-### The Work
-Our team completed the project in [X] days, which included:
+Mark the junction with the public sidewalk on your sketch. Keep any work there on its own line until a contractor confirms the right-of-way requirements with Seattle. Bring photos of the junction and any root damage to the [walkway consultation](/services/concrete-sidewalks/).
 
-1. **Preparation** - Proper site prep to ensure quality results
-2. **Execution** - Skilled craftsmanship using quality materials
-3. **Quality Control** - Multiple inspections throughout the process
-4. **Final Walkthrough** - Client sign-off before considering the job complete
-
-## The Results
-
-The client was thrilled with the outcome. Here's what they said:
-
-> "We couldn't be happier with the work. The team was professional, showed up on time, and the final result exceeded our expectations. We've already recommended them to our neighbors."
-
-### By the Numbers
-- Project completed on schedule
-- Zero callbacks or warranty issues
-- Client referred 2 additional customers
-
-## Ready for Your Project?
-
-If you're looking for reliable concrete seattle wa in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
-
----
-
-*This case study represents a typical project. Your results may vary based on specific conditions and requirements.*
+If water collects at the turn, record the location after the next rain. The [drainage checklist](/case-studies/seattle-concrete-contractors-case-study-results/) shows what to note.

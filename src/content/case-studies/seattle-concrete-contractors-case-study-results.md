@@ -1,51 +1,22 @@
 ---
-title: "Seattle Concrete Contractors — Case Study & Results"
-description: "See how we delivered exceptional seattle concrete contractors results for a Seattle, WA client. Real project, real outcomes."
-date: "2026-02-16"
-category: "case-study"
+title: "Document where rainwater collects"
+description: "Photographs of a wet driveway and the same area after it dries give the estimator a useful starting point for a drainage discussion."
+date: "2026-12-30"
+category: "Plan the work"
 ---
 
-# Seattle Concrete Contractors — Case Study & Results
+## Make a wet-weather record
 
-## The Challenge
+Choose a safe place on your property with a clear view of the area. Take one wide photo during ordinary rain and another from the same point after the rain stops. Note the times. Avoid standing in traffic, moving water or a flooded area.
 
-A Seattle, WA property owner came to us with a common problem: they needed professional seattle concrete contractors services but had been burned by contractors who overpromised and underdelivered.
+On a sketch, mark the house, garage threshold, downspouts, existing grates and planting beds. Use arrows for water movement you can actually see. Leave unknown pipe connections as questions.
 
-After getting quotes from three other companies, they chose Cloud Concrete of Seattle based on our transparent pricing and detailed project plan.
+## Follow one puddle
 
-## Our Approach
+Suppose the low point is beside the garage. During rain, water crosses the driveway from a downspout. An hour later the rest of the driveway looks dry but a strip beside the door is still wet. Those are two separate observations.
 
-We started with a thorough on-site assessment. Here's what we found and how we addressed it:
+Ask which part of the proposal addresses the incoming water and which part addresses the low spot. Ask where water will end up, who confirms the outlet and what maintenance the owner will need to do.
 
-### Initial Assessment
-- Conducted comprehensive site evaluation
-- Documented existing conditions with photos
-- Identified potential challenges before starting work
-- Provided detailed written estimate with no hidden fees
+## Compare the proposed work
 
-### The Work
-Our team completed the project in [X] days, which included:
-
-1. **Preparation** - Proper site prep to ensure quality results
-2. **Execution** - Skilled craftsmanship using quality materials
-3. **Quality Control** - Multiple inspections throughout the process
-4. **Final Walkthrough** - Client sign-off before considering the job complete
-
-## The Results
-
-The client was thrilled with the outcome. Here's what they said:
-
-> "We couldn't be happier with the work. The team was professional, showed up on time, and the final result exceeded our expectations. We've already recommended them to our neighbors."
-
-### By the Numbers
-- Project completed on schedule
-- Zero callbacks or warranty issues
-- Client referred 2 additional customers
-
-## Ready for Your Project?
-
-If you're looking for reliable seattle concrete contractors in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
-
----
-
-*This case study represents a typical project. Your results may vary based on specific conditions and requirements.*
+Seattle Public Utilities lists driveway drains and private drainage systems in its [wet weather preparation guidance](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/drainage-issues/wet-weather-preparation). Bring that maintenance history to a [repair assessment](/services/concrete-repair/#resurfacing). Request separate line items for any drainage work, slab repairs and surface finish.

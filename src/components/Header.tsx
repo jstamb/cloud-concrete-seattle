@@ -26,28 +26,28 @@ export default function Header() {
           {/* Desktop Nav */}
           <nav className="hidden lg:flex items-center space-x-8 text-sm font-bold text-slate-300">
             <div className="relative group">
-              <button className="hover:text-brand-secondary transition-colors uppercase tracking-wider flex items-center gap-1">
+              <a href="/services/" className="hover:text-brand-secondary transition-colors uppercase tracking-wider flex items-center gap-1">
                 Services
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path d="M19 9l-7 7-7-7"/>
                 </svg>
-              </button>
-              <div className="absolute top-full left-0 mt-2 w-64 bg-brand-dark border border-white/10 rounded-xl shadow-2xl p-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+              </a>
+              <div className="absolute top-full left-0 w-64 bg-brand-dark border border-white/10 rounded-xl shadow-2xl p-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:visible group-focus-within:opacity-100 transition-all">
                 <div className="grid grid-cols-1 gap-2">
                   {SERVICES.slice(0, 6).map(s => (
-                    <a key={s.slug} href={`/services/${s.slug}`} className="hover:text-brand-secondary text-xs uppercase tracking-widest py-1 block">
+                    <a key={s.slug} href={`/services/${s.slug}/`} className="hover:text-brand-secondary text-xs uppercase tracking-widest py-1 block">
                       {s.name}
                     </a>
                   ))}
-                  <a href="/services" className="text-brand-secondary text-xs font-black uppercase tracking-widest mt-2 block border-t border-white/5 pt-2">
+                  <a href="/services/" className="text-brand-secondary text-xs font-black uppercase tracking-widest mt-2 block border-t border-white/5 pt-2">
                     All Services &rarr;
                   </a>
                 </div>
               </div>
             </div>
-            <a href="/locations" className="hover:text-brand-secondary transition-colors uppercase tracking-wider">Locations</a>
-            <a href="/blog" className="hover:text-brand-secondary transition-colors uppercase tracking-wider">Blog</a>
-            <a href="/about" className="hover:text-brand-secondary transition-colors uppercase tracking-wider">About</a>
+            <a href="/locations/" className="hover:text-brand-secondary transition-colors uppercase tracking-wider">Locations</a>
+            <a href="/blog/" className="hover:text-brand-secondary transition-colors uppercase tracking-wider">Blog</a>
+            <a href="/about/" className="hover:text-brand-secondary transition-colors uppercase tracking-wider">About</a>
             <a
               href={`tel:${PHONE_NUMBER}`}
               className="bg-brand-primary text-white px-6 py-3 rounded-lg hover:brightness-110 transition-all shadow-lg flex items-center space-x-2 border border-white/10"
@@ -60,7 +60,7 @@ export default function Header() {
           </nav>
 
           {/* Mobile Toggle */}
-          <button className="lg:hidden text-white" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+          <button type="button" aria-label={mobileMenuOpen ? "Close menu" : "Open menu"} aria-expanded={mobileMenuOpen} className="lg:hidden text-white p-2" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
             <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d={mobileMenuOpen ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16M4 18h16"} />
             </svg>
@@ -74,14 +74,16 @@ export default function Header() {
           <div className="space-y-4">
             <p className="text-xs font-black text-brand-secondary uppercase tracking-[0.3em]">Our Services</p>
             {SERVICES.slice(0, 5).map(s => (
-              <a key={s.slug} href={`/services/${s.slug}`} onClick={() => setMobileMenuOpen(false)} className="block font-bold text-white text-sm uppercase tracking-wider pl-4 border-l border-white/10 py-1">
+              <a key={s.slug} href={`/services/${s.slug}/`} onClick={() => setMobileMenuOpen(false)} className="block font-bold text-white text-sm uppercase tracking-wider pl-4 border-l border-white/10 py-1">
                 {s.name}
               </a>
             ))}
           </div>
-          <a href="/locations" onClick={() => setMobileMenuOpen(false)} className="block font-bold text-white text-lg uppercase tracking-wider">Locations</a>
-          <a href="/blog" onClick={() => setMobileMenuOpen(false)} className="block font-bold text-white text-lg uppercase tracking-wider">Blog</a>
-          <a href="/about" onClick={() => setMobileMenuOpen(false)} className="block font-bold text-white text-lg uppercase tracking-wider">About</a>
+          <a href="/services/" onClick={() => setMobileMenuOpen(false)} className="block font-bold text-white text-lg uppercase">All services</a>
+          <a href="/contact/" onClick={() => setMobileMenuOpen(false)} className="block font-bold text-brand-secondary text-lg uppercase">Free estimate</a>
+          <a href="/locations/" onClick={() => setMobileMenuOpen(false)} className="block font-bold text-white text-lg uppercase tracking-wider">Locations</a>
+          <a href="/blog/" onClick={() => setMobileMenuOpen(false)} className="block font-bold text-white text-lg uppercase tracking-wider">Blog</a>
+          <a href="/about/" onClick={() => setMobileMenuOpen(false)} className="block font-bold text-white text-lg uppercase tracking-wider">About</a>
           <a href={`tel:${PHONE_NUMBER}`} className="block w-full text-center bg-brand-primary text-white py-4 rounded-lg font-black text-xl shadow-xl">{PHONE_NUMBER}</a>
         </div>
       )}

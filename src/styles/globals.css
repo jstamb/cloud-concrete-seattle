@@ -125,3 +125,14 @@ body {
 .blog-content tbody tr:last-child td {
   border-bottom: none;
 }
+
+.blog-content a {
+  color: var(--color-brand-primary);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.blog-content h2, .blog-content h3, .blog-content p, .blog-content li {
+  overflow-wrap: anywhere;
+}

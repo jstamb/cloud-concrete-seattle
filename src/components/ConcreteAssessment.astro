@@ -1,0 +1,45 @@
+---
+const options = [
+  {
+    title: 'The surface is wearing away',
+    question: 'Is the top flaking while the panels still line up? Ask which areas will accept an overlay and what will need patching or removal first.',
+    path: '/services/concrete-repair/#resurfacing',
+    link: 'Check resurfacing options',
+  },
+  {
+    title: 'One edge sits higher',
+    question: 'Photograph the change in height and where water collects. Ask what caused the movement and which panels can stay.',
+    path: '/services/concrete-leveling/',
+    link: 'Compare leveling and replacement',
+  },
+  {
+    title: 'You want a new layout',
+    question: 'Mark the area you want to keep, the area to remove and the new outline. Ask the estimator to price each section separately.',
+    path: '/case-studies/concrete-driveways-seattle-case-study-results/',
+    link: 'Measure a driveway in sections',
+  },
+];
+---
+<section class="bg-slate-50 py-16 md:py-24" aria-labelledby="assessment-heading">
+  <div class="container mx-auto px-4">
+    <h2 id="assessment-heading" class="max-w-3xl text-3xl md:text-5xl font-black text-brand-dark tracking-tight">
+      Can you resurface the concrete you have?
+    </h2>
+    <p class="max-w-3xl mt-5 text-lg text-slate-600">
+      Start with what you can see. A site visit will help separate finish problems from movement beneath the slab.
+    </p>
+    <div class="grid gap-5 mt-9 md:grid-cols-3">
+      {options.map(option => (
+        <div class="flex flex-col gap-4 bg-white rounded-3xl border border-slate-200 p-6 lg:p-8">
+          <h3 class="text-xl font-black text-brand-dark">{option.title}</h3>
+          <p class="text-slate-600 leading-relaxed">{option.question}</p>
+          <a href={option.path} class="mt-auto text-brand-primary font-bold underline underline-offset-4">{option.link}</a>
+        </div>
+      ))}
+    </div>
+    <div class="mt-8 flex flex-wrap gap-x-8 gap-y-5 items-center">
+      <a href="/contact/" class="bg-brand-primary rounded-xl px-6 py-4 font-black text-white hover:brightness-110">Request a free site audit</a>
+      <a href="https://maps.google.com/maps?cid=4022245650058555371" class="text-brand-primary font-bold underline underline-offset-4">Read customer reviews on Google Maps</a>
+    </div>
+  </div>
+</section>

@@ -15,13 +15,13 @@ const schema = {
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": DOMAIN
+      "item": `${DOMAIN}/`
     },
     ...items.map((item, index) => ({
       "@type": "ListItem",
       "position": index + 2,
       "name": item.name,
-      "item": `${DOMAIN}${item.url}`
+      "item": `${DOMAIN}${item.url.replace(/\/$/, '')}/`
     }))
   ]
 };

@@ -180,7 +180,7 @@ const neighborhoodFlavor = localInsights[location.name] ||
             <div class="text-center py-10">
               <h3 class="text-3xl font-black text-brand-dark mb-6">Serving Every Block of {location.name}</h3>
               <p class="text-slate-500 font-medium mb-10">If your property is within the Seattle city limits near {location.zip || location.name}, we are your local experts. Request a quote today and see the Cloud Concrete difference.</p>
-              <a href="/contact" class="bg-brand-primary text-white px-12 py-5 rounded-xl font-black text-xl shadow-2xl hover:scale-105 transition-all inline-block">
+              <a href="/contact/" class="bg-brand-primary text-white px-12 py-5 rounded-xl font-black text-xl shadow-2xl hover:scale-105 transition-all inline-block">
                 Request Free {location.name} Estimate
               </a>
             </div>
@@ -193,7 +193,7 @@ const neighborhoodFlavor = localInsights[location.name] ||
               <h4 class="text-lg font-black mb-6 uppercase tracking-widest text-brand-secondary">Other Services in {location.name}</h4>
               <div class="grid grid-cols-1 gap-3">
                 {SERVICES.filter(s => s.slug !== service.slug).slice(0, 12).map(s => (
-                  <a href={`/${s.slug}-${location.slug}`} class="text-sm font-bold text-slate-400 hover:text-white transition-all flex items-center gap-2 group">
+                  <a href={`/${s.slug}-${location.slug}/`} class="text-sm font-bold text-slate-400 hover:text-white transition-all flex items-center gap-2 group">
                     <span class="w-1.5 h-1.5 bg-brand-primary rounded-full group-hover:scale-150 transition-transform"></span>
                     {s.name} in {location.name}
                   </a>

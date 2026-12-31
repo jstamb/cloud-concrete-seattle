@@ -28,6 +28,7 @@ export interface ServiceContent {
   metaDescription?: string;
   benefits: ServiceBenefit[];
   processSteps: ServiceProcessStep[];
+  // Source notes only. Confirm job records and permission before publishing a result.
   caseStudy: ServiceCaseStudy;
   faqs: ServiceFAQ[];
   localContext: string;
@@ -53,13 +54,6 @@ export interface Neighborhood {
   zip: string;
 }
 
-export interface Testimonial {
-  name: string;
-  location: string;
-  text: string;
-  rating: number;
-}
-
 export interface BlogListItem {
   position: number;
   name: string;
@@ -72,7 +66,8 @@ export interface BlogPost {
   slug: string;
   category: string;
   date: string;
-  dateISO?: string;
+  dateISO: string;
+  updatedISO?: string;
   excerpt: string;
   content: string;
   author: string;

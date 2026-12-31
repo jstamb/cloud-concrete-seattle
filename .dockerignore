@@ -30,4 +30,5 @@ Thumbs.db
 
 # Misc
 *.md
+!src/content/case-studies/*.md
 *.log

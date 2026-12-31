@@ -13,9 +13,9 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
   "name": BUSINESS_NAME,
-  "description": "Seattle's top-rated concrete contractors specializing in concrete flatwork, driveways, patios, foundations, stamped concrete, and decorative concrete. Licensed, bonded, and insured with a 10-year warranty. Call (206) 495-0997.",
+  "description": "Seattle concrete contractors specializing in concrete flatwork, driveways, patios, foundations, stamped concrete, and decorative concrete. Licensed, bonded, and insured with a 10-year warranty. Call (206) 495-0997.",
   "image": `${DOMAIN}/images/CloudConcreteofSeattle.jpeg`,
-  "url": DOMAIN,
+  "url": `${DOMAIN}/`,
   "telephone": PHONE_NUMBER,
   "priceRange": "$$-$$$$",
   "address": {
@@ -26,25 +26,12 @@ const localBusinessSchema = {
     "postalCode": "98104",
     "addressCountry": "US"
   },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 47.608715,
-    "longitude": -122.339798
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "07:00",
-      "closes": "18:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": "08:00",
-      "closes": "16:00"
-    }
-  ],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "08:00",
+    "closes": "17:00"
+  }],
   "areaServed": [
     {
       "@type": "City",
@@ -118,18 +105,7 @@ const localBusinessSchema = {
       }
     ]
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "57",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://www.google.com/maps/place/Cloud+Concrete+of+Seattle",
-    "https://maps.app.goo.gl/FPQGnNpmpffuPjqv7"
-  ],
-  "hasMap": "https://maps.app.goo.gl/FPQGnNpmpffuPjqv7"
+  "hasMap": "https://maps.google.com/maps?cid=4022245650058555371"
 };
 
 const schema = type === 'LocalBusiness' ? localBusinessSchema : data;

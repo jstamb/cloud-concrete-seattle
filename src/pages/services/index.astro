@@ -13,7 +13,7 @@ const description = "Full-service concrete companies in Seattle, WA. Expert driv
   <div class="pb-32">
     <div class="bg-brand-dark py-20 text-white">
       <div class="container mx-auto px-4 text-center">
-        <h1 class="text-5xl md:text-7xl font-black mb-6 uppercase tracking-tight">Concrete Contractor <br/><span class="text-brand-secondary italic">Services</span></h1>
+        <h1 class="text-4xl sm:text-5xl md:text-7xl font-black mb-6 uppercase tracking-tight">Concrete Contractor <br/><span class="text-brand-secondary italic">Services</span></h1>
         <p class="text-lg text-slate-400 max-w-2xl mx-auto font-medium">Full-service concrete contractor for residential and commercial Seattle projects. Free estimates.</p>
       </div>
     </div>
@@ -22,7 +22,7 @@ const description = "Full-service concrete companies in Seattle, WA. Expert driv
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
         {SERVICES.map(service => (
           <a
-            href={`/services/${service.slug}`}
+            href={`/services/${service.slug}/`}
             class="group p-5 bg-white border border-slate-100 rounded-2xl hover:shadow-xl hover:border-brand-primary/20 transition-all duration-300 flex flex-col h-full"
           >
             <div class="flex items-center gap-3 mb-2">

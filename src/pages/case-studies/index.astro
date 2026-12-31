@@ -2,35 +2,38 @@
 import Layout from '@/layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 
-const caseStudies = await getCollection('case-studies');
+const guides = (await getCollection('case-studies')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const stages = ['Measure the space', 'Plan the work', 'Compare estimates'];
+if (guides.some(guide => !guide.data.category || !stages.includes(guide.data.category))) {
+  throw new Error('Choose a project planning stage for every guide');
+}
 ---
 
-<Layout 
-  title="Case Studies | Cloud Concrete of Seattle"
-  description="See real results from our concrete projects across Seattle. Case studies featuring driveways, patios, foundations, and more."
+<Layout
+  title="Seattle Concrete Project Planning Guides | Cloud Concrete of Seattle"
+  description="Measure a Seattle driveway or patio, plan access and drainage, and compare itemized concrete quotes using practical examples."
 >
-  <div class="container mx-auto px-4 py-16">
-    <h1 class="text-4xl font-black text-brand-dark mb-4">Case Studies</h1>
-    <p class="text-xl text-slate-600 mb-12 max-w-2xl">
-      Real projects, real results. See how we deliver exceptional concrete work for Seattle homeowners and businesses.
+  <div class="container mx-auto px-4 py-12 md:py-20">
+    <h1 class="text-4xl md:text-6xl font-black text-brand-dark max-w-3xl tracking-tight">Plan a Seattle concrete project</h1>
+    <p class="mt-6 mb-10 text-xl leading-relaxed text-slate-600 max-w-3xl">
+      Bring a sketch, measurements and a few decisions to your site visit. These examples use sample dimensions so you can work through each step with your own numbers.
     </p>
-    
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-      {caseStudies.map((study) => (
-        <a href={`/case-studies/${study.slug}`} class="group">
-          <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all">
-            <div class="h-48 bg-slate-200"></div>
-            <div class="p-6">
-              <h2 class="text-xl font-bold text-brand-dark group-hover:text-brand-primary transition-colors mb-2">
-                {study.data.title}
-              </h2>
-              <p class="text-slate-600 text-sm line-clamp-2">
-                {study.data.description}
-              </p>
-            </div>
-          </div>
-        </a>
-      ))}
-    </div>
+    {stages.map((stage, index) => (
+      <section class="mt-12">
+        <h2 class="flex gap-4 items-center mb-5 text-2xl font-black text-brand-dark">
+          <span aria-hidden="true" class="text-brand-primary">0{index + 1}</span>{stage}
+        </h2>
+        <div class="grid md:grid-cols-3 gap-5">
+          {guides.filter(guide => guide.data.category === stage).map(guide => (
+            <a href={`/case-studies/${guide.slug}/`} class="group flex flex-col gap-3 p-6 rounded-2xl bg-white border border-slate-200 hover:border-brand-primary focus-visible:outline-2">
+              <h3 class="text-xl font-bold text-brand-dark group-hover:text-brand-primary">{guide.data.title}</h3>
+              <p class="text-slate-600 leading-relaxed">{guide.data.description}</p>
+              <span class="mt-auto pt-2 text-sm font-bold text-brand-primary">Open guide <span aria-hidden="true">→</span></span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+    <a href="/contact/" class="mt-12 inline-block bg-brand-primary text-white px-6 py-4 rounded-xl font-bold">Request a free estimate</a>
   </div>
 </Layout>

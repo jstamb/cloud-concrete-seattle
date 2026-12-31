@@ -1,51 +1,24 @@
 ---
-title: "Expert Concrete Contractors — Case Study & Results"
-description: "See how we delivered exceptional expert concrete contractors in seattle results for a Seattle, WA client. Real project, real outcomes."
-date: "2026-02-16"
-category: "case-study"
+title: "Compare resurfacing, partial repair and replacement"
+description: "Two proposals can describe the same driveway while covering very different amounts of concrete. Ask the estimator to identify what will stay."
+date: "2026-12-30"
+category: "Compare estimates"
 ---
 
-# Expert Concrete Contractors — Case Study & Results
+## Map the problem by panel
 
-## The Challenge
+Give each slab panel a letter. Mark surface wear, missing edges, cracks, vertical changes and areas where rain collects. A contractor can use the sketch to explain which conditions need a closer inspection.
 
-A Seattle, WA property owner came to us with a common problem: they needed professional expert concrete contractors in seattle services but had been burned by contractors who overpromised and underdelivered.
+For example, a 400-square-foot driveway might have four equal panels. If one panel needs replacement, the proposal could include 100 square feet of removal plus 300 square feet of surface preparation. A second proposal pricing removal of all 400 square feet describes a different job.
 
-After getting quotes from three other companies, they chose Cloud Concrete of Seattle based on our transparent pricing and detailed project plan.
+## Ask three different questions
 
-## Our Approach
+**Resurfacing.** What evidence shows that the retained concrete can support the proposed finish? Ask how cracks, edges and transitions at the garage will be handled and which defects might show through.
 
-We started with a thorough on-site assessment. Here's what we found and how we addressed it:
+**Partial repair.** Which panels will be removed or lifted? Ask who investigates the cause of movement and how the adjoining surfaces will meet. Request an example of the expected color difference.
 
-### Initial Assessment
-- Conducted comprehensive site evaluation
-- Documented existing conditions with photos
-- Identified potential challenges before starting work
-- Provided detailed written estimate with no hidden fees
+**Replacement.** What existing material will leave the site? Ask which base work, drainage changes and finish details are included, and how unexpected conditions will be priced.
 
-### The Work
-Our team completed the project in [X] days, which included:
+## Record what can change the decision
 
-1. **Preparation** - Proper site prep to ensure quality results
-2. **Execution** - Skilled craftsmanship using quality materials
-3. **Quality Control** - Multiple inspections throughout the process
-4. **Final Walkthrough** - Client sign-off before considering the job complete
-
-## The Results
-
-The client was thrilled with the outcome. Here's what they said:
-
-> "We couldn't be happier with the work. The team was professional, showed up on time, and the final result exceeded our expectations. We've already recommended them to our neighbors."
-
-### By the Numbers
-- Project completed on schedule
-- Zero callbacks or warranty issues
-- Client referred 2 additional customers
-
-## Ready for Your Project?
-
-If you're looking for reliable expert concrete contractors in seattle in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
-
----
-
-*This case study represents a typical project. Your results may vary based on specific conditions and requirements.*
+Ask the crew to state what finding would require a different method and how you will approve it. A photograph alone cannot establish the condition below the surface. Bring the sketch and any [rainwater observations](/case-studies/seattle-concrete-contractors-case-study-results/) to a [concrete repair assessment](/services/concrete-repair/#resurfacing).

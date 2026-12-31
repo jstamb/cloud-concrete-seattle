@@ -1,4 +1,5 @@
 ---
+import { estimateNotes } from '@/lib/estimate-notes';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import LeadForm from '@/components/LeadForm';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema.astro';
@@ -16,6 +17,7 @@ export function getStaticPaths() {
 
 const { service } = Astro.props;
 const content = SERVICES_CONTENT[service.slug];
+const estimate = estimateNotes[service.slug];
 const relatedServices = content?.relatedServices
   ?.map(slug => SERVICES.find(s => s.slug === slug))
   .filter(Boolean) ?? [];
@@ -48,7 +50,7 @@ const description = content?.metaDescription ?? `Expert ${service.name.toLowerCa
               <svg class="w-5 h-5 text-brand-secondary" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 005.455 5.455l.773-1.548a1 1 0 011.06-.539l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
               {PHONE_NUMBER}
             </a>
-            <a href="/contact" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-10 py-5 rounded-xl font-black text-lg transition-all flex items-center gap-3">
+            <a href="/contact/" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-10 py-5 rounded-xl font-black text-lg transition-all flex items-center gap-3">
               Get Free Estimate
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
             </a>
@@ -110,7 +112,7 @@ const description = content?.metaDescription ?? `Expert ${service.name.toLowerCa
                 <div class="mb-10 text-slate-300 font-medium leading-relaxed relative z-10 whitespace-pre-line">{content.localContext}</div>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4 relative z-10">
                   {NEIGHBORHOODS.slice(0, 8).map(n => (
-                    <a href={`/${service.slug}-${n.slug}`} class="text-xs font-black uppercase tracking-widest text-slate-400 hover:text-brand-secondary transition-colors">
+                    <a href={`/${service.slug}-${n.slug}/`} class="text-xs font-black uppercase tracking-widest text-slate-400 hover:text-brand-secondary transition-colors">
                       {n.name} &rarr;
                     </a>
                   ))}
@@ -118,37 +120,15 @@ const description = content?.metaDescription ?? `Expert ${service.name.toLowerCa
               </div>
             )}
 
-            <!-- Case Study -->
-            {content?.caseStudy && (
-              <div class="mb-16">
-                <h3 class="text-3xl font-black text-brand-dark mb-8 tracking-tight">Recent Project: {content.caseStudy.title}</h3>
-                <div class="bg-slate-50 p-10 rounded-[2.5rem] border border-slate-100">
-                  <div class="flex flex-wrap gap-3 mb-6">
-                    <span class="bg-brand-primary/10 text-brand-primary text-xs font-black px-4 py-1.5 rounded-full uppercase tracking-widest">{content.caseStudy.neighborhood}</span>
-                    <span class="bg-slate-200 text-slate-600 text-xs font-black px-4 py-1.5 rounded-full uppercase tracking-widest">{content.caseStudy.projectType}</span>
-                  </div>
-                  <div class="space-y-6">
-                    <div>
-                      <h4 class="text-lg font-black text-brand-dark mb-2">The Challenge</h4>
-                      <p class="text-slate-600 font-medium leading-relaxed">{content.caseStudy.challenge}</p>
-                    </div>
-                    <div>
-                      <h4 class="text-lg font-black text-brand-dark mb-2">Our Solution</h4>
-                      <p class="text-slate-600 font-medium leading-relaxed">{content.caseStudy.solution}</p>
-                    </div>
-                    <div>
-                      <h4 class="text-lg font-black text-brand-dark mb-2">The Result</h4>
-                      <p class="text-slate-600 font-medium leading-relaxed">{content.caseStudy.result}</p>
-                    </div>
-                  </div>
-                  <div class="mt-8 pt-6 border-t border-slate-200">
-                    <a href="/contact" class="inline-flex items-center gap-2 text-brand-primary font-black hover:underline">
-                      Want similar results? Get a free estimate
-                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                  </div>
+            {estimate && (
+              <section id={service.slug === 'concrete-repair' ? 'resurfacing' : 'estimate-details'} class="mb-16 scroll-mt-32 rounded-3xl bg-slate-50 p-6 sm:p-9">
+                <h3 class="text-2xl sm:text-3xl font-black text-brand-dark mb-4 tracking-tight">{estimate.question}</h3>
+                <p class="text-slate-700 leading-relaxed">{estimate.detail}</p>
+                <div class="flex flex-col items-start gap-4 mt-6">
+                  <a href={estimate.href} class="text-brand-primary font-bold underline underline-offset-4">{estimate.label}</a>
+                  <a href="/contact/" class="text-brand-dark font-black underline underline-offset-4">Get a free estimate</a>
                 </div>
-              </div>
+              </section>
             )}
 
             <!-- Why Choose Us -->
@@ -157,7 +137,7 @@ const description = content?.metaDescription ?? `Expert ${service.name.toLowerCa
                 <h3 class="text-3xl font-black text-brand-dark mb-8 tracking-tight">Why Choose Cloud Concrete for {service.name}</h3>
                 <div class="text-slate-600 font-medium leading-relaxed whitespace-pre-line">{content.whyChooseUs}</div>
                 <div class="mt-8">
-                  <a href="/contact" class="inline-flex items-center gap-3 bg-brand-primary hover:brightness-110 text-white px-8 py-4 rounded-xl font-black text-lg transition-all shadow-xl">
+                  <a href="/contact/" class="inline-flex items-center gap-3 bg-brand-primary hover:brightness-110 text-white px-8 py-4 rounded-xl font-black text-lg transition-all shadow-xl">
                     <svg class="w-5 h-5 text-brand-secondary" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 005.455 5.455l.773-1.548a1 1 0 011.06-.539l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
                     Request Your Free Estimate
                   </a>
@@ -209,7 +189,7 @@ const description = content?.metaDescription ?? `Expert ${service.name.toLowerCa
                 <h3 class="text-3xl font-black text-brand-dark mb-8 tracking-tight">Related Concrete Services</h3>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {relatedServices.map(related => (
-                    <a href={`/services/${related!.slug}`} class="group flex items-center gap-4 p-5 bg-white border border-slate-100 rounded-2xl hover:shadow-lg hover:border-brand-primary/20 transition-all">
+                    <a href={`/services/${related!.slug}/`} class="group flex items-center gap-4 p-5 bg-white border border-slate-100 rounded-2xl hover:shadow-lg hover:border-brand-primary/20 transition-all">
                       <div class="flex-shrink-0 w-10 h-10 bg-brand-primary/10 text-brand-primary rounded-xl flex items-center justify-center group-hover:bg-brand-primary group-hover:text-white transition-colors">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
                       </div>
@@ -232,7 +212,7 @@ const description = content?.metaDescription ?? `Expert ${service.name.toLowerCa
                   Get a free, no-obligation estimate from Seattle's most trusted concrete contractor. Licensed, bonded, and insured for your protection.
                 </p>
                 <div class="flex flex-wrap gap-4">
-                  <a href="/contact" class="bg-white text-brand-primary hover:bg-slate-100 px-8 py-4 rounded-xl font-black text-lg transition-all">
+                  <a href="/contact/" class="bg-white text-brand-primary hover:bg-slate-100 px-8 py-4 rounded-xl font-black text-lg transition-all">
                     Get Free Estimate
                   </a>
                   <a href={`tel:${PHONE_NUMBER}`} class="bg-white/20 hover:bg-white/30 border border-white/30 text-white px-8 py-4 rounded-xl font-black text-lg transition-all flex items-center gap-2">

@@ -35,13 +35,13 @@ const fullOgImage = ogImage.startsWith('http') ? ogImage : `${DOMAIN}${ogImage}`
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="keywords" content="concrete contractors seattle, concrete flatwork seattle, concrete driveway Seattle, stamped concrete Seattle, concrete patio Seattle, foundation contractor Seattle, seattle concrete company, concrete repair seattle, concrete resurfacing seattle" />
-    <link rel="canonical" href={canonicalURL} />
+    {!noIndex && <link rel="canonical" href={canonicalURL} />}
 
     {noIndex && <meta name="robots" content="noindex, nofollow" />}
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content={canonicalURL} />
+    {!noIndex && <meta property="og:url" content={canonicalURL} />}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={fullOgImage} />
@@ -57,8 +57,6 @@ const fullOgImage = ogImage.startsWith('http') ? ogImage : `${DOMAIN}${ogImage}`
     <!-- Geo -->
     <meta name="geo.region" content="US-WA" />
     <meta name="geo.placename" content="Seattle" />
-    <meta name="geo.position" content="47.613042;-122.3420644" />
-    <meta name="ICBM" content="47.613042, -122.3420644" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -68,42 +66,9 @@ const fullOgImage = ogImage.startsWith('http') ? ogImage : `${DOMAIN}${ogImage}`
     <!-- Rybbit Analytics -->
     <script src="https://app.rybbit.io/api/script.js" data-site-id="5b7460f0c557" defer></script>
 
-    <JsonLd />
+    {!noIndex && <JsonLd />}
   </head>
   <body class="bg-slate-50 text-slate-900 overflow-x-hidden">
-    <!-- Noscript fallback for SEO crawlers -->
-    <noscript>
-      <div style="padding: 40px; max-width: 800px; margin: 0 auto; font-family: system-ui, sans-serif;">
-        <h1>Cloud Concrete of Seattle - Seattle's Top Concrete Contractors</h1>
-        <p>Seattle's trusted concrete contractors specializing in concrete flatwork, driveways, patios, foundations, stamped concrete, and decorative concrete. Licensed, bonded, and insured with a 10-year warranty on all structural work.</p>
-
-        <h2>Our Concrete Services</h2>
-        <ul>
-          <li><a href="/services/concrete-driveways">Concrete Driveways</a> - Custom-built driveways for Seattle homes</li>
-          <li><a href="/services/stamped-concrete">Stamped Concrete</a> - Decorative concrete with stone and wood patterns</li>
-          <li><a href="/services/concrete-patios">Concrete Patios</a> - Outdoor living spaces built to last</li>
-          <li><a href="/services/concrete-foundations">Concrete Foundations</a> - Structural foundation services</li>
-          <li><a href="/services/concrete-retaining-walls">Retaining Walls</a> - Engineered slope stabilization</li>
-          <li><a href="/services/exposed-aggregate">Exposed Aggregate</a> - Slip-resistant decorative finishes</li>
-        </ul>
-
-        <h2>Service Areas</h2>
-        <p>Serving Seattle neighborhoods including Ballard, Capitol Hill, Queen Anne, West Seattle, Fremont, and all surrounding areas including Bellevue, Kirkland, Redmond, and Renton.</p>
-
-        <nav>
-          <a href="/">Home</a> |
-          <a href="/about">About Us</a> |
-          <a href="/services">Services</a> |
-          <a href="/locations">Service Areas</a> |
-          <a href="/blog">Blog</a> |
-          <a href="/contact">Contact</a>
-        </nav>
-
-        <p><strong>Contact Us:</strong> Call (206) 495-0997 for a free estimate</p>
-        <p>Cloud Concrete of Seattle - Licensed and Insured Concrete Contractors</p>
-      </div>
-    </noscript>
-
     <div class="flex flex-col min-h-screen">
       <Header client:load />
       <Breadcrumbs />

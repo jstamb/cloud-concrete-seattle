@@ -27,7 +27,7 @@ const greaterSeattle = NEIGHBORHOODS.filter(n => parseInt(n.zip) < 98101 || pars
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
           {coreSeattle.map(n => (
             <a
-              href={`/locations/${n.slug}`}
+              href={`/locations/${n.slug}/`}
               class="p-6 bg-white border border-slate-100 rounded-2xl text-center hover:shadow-xl hover:border-brand-primary/20 transition-all group"
             >
               <span class="font-black text-slate-800 text-sm uppercase tracking-wider group-hover:text-brand-primary transition-colors block">{n.name}</span>
@@ -42,7 +42,7 @@ const greaterSeattle = NEIGHBORHOODS.filter(n => parseInt(n.zip) < 98101 || pars
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
           {greaterSeattle.map(n => (
             <a
-              href={`/locations/${n.slug}`}
+              href={`/locations/${n.slug}/`}
               class="p-6 bg-white border border-slate-100 rounded-2xl text-center hover:shadow-xl hover:border-brand-primary/20 transition-all group"
             >
               <span class="font-black text-slate-800 text-sm uppercase tracking-wider group-hover:text-brand-primary transition-colors block">{n.name}</span>
@@ -56,7 +56,7 @@ const greaterSeattle = NEIGHBORHOODS.filter(n => parseInt(n.zip) < 98101 || pars
         <div class="absolute top-0 right-0 w-64 h-64 bg-brand-primary/10 rounded-full -mr-32 -mt-32"></div>
         <h3 class="text-3xl font-black mb-6 relative z-10 uppercase tracking-tight">Need Service Elsewhere?</h3>
         <p class="text-lg text-slate-400 max-w-2xl mx-auto mb-10 font-medium relative z-10">We frequently handle projects beyond these core areas for larger structural and commercial builds. Contact us today to see if your property is within our extended service range.</p>
-        <a href="/contact" class="bg-brand-primary text-white px-10 py-5 rounded-xl font-black text-sm uppercase tracking-widest inline-block shadow-2xl hover:scale-105 transition-all relative z-10">
+        <a href="/contact/" class="bg-brand-primary text-white px-10 py-5 rounded-xl font-black text-sm uppercase tracking-widest inline-block shadow-2xl hover:scale-105 transition-all relative z-10">
           Check Service Availability
         </a>
       </div>

@@ -1,51 +1,26 @@
 ---
-title: "Seattle Concrete Patio — Case Study & Results"
-description: "See how we delivered exceptional seattle concrete patio results for a Seattle, WA client. Real project, real outcomes."
-date: "2026-02-16"
-category: "case-study"
+title: "Size a patio around the door and planting beds"
+description: "Use a full-size outline to test the furniture layout. Then subtract the space you want to keep for planting."
+date: "2026-12-30"
+category: "Measure the space"
 ---
 
-# Seattle Concrete Patio — Case Study & Results
+## Test the route through the yard
 
-## The Challenge
+Lay out the corners of the proposed patio with a hose or removable markers. Put the table and chairs in position. Open the back door, pull a chair out and walk a normal route to the side gate. If you use a grill or a mobile planter, mark the space it takes up too.
 
-A Seattle, WA property owner came to us with a common problem: they needed professional seattle concrete patio services but had been burned by contractors who overpromised and underdelivered.
+A narrow pinch point may need a change to just one edge. Mark that area before enlarging the whole patio.
 
-After getting quotes from three other companies, they chose Cloud Concrete of Seattle based on our transparent pricing and detailed project plan.
+## Keep a rectangular bed open
 
-## Our Approach
+A 16-by-12-foot outline covers 192 square feet. A planting bed occupying a 4-by-3-foot corner inside that outline removes 12 square feet. The remaining footprint is **180 square feet**.
 
-We started with a thorough on-site assessment. Here's what we found and how we addressed it:
+A second option keeps that bed but adds a 2-by-6-foot landing beyond the outline. It brings the total to 192 square feet. The two shapes have different edges even though the second has the same area as the original rectangle.
 
-### Initial Assessment
-- Conducted comprehensive site evaluation
-- Documented existing conditions with photos
-- Identified potential challenges before starting work
-- Provided detailed written estimate with no hidden fees
+## Ask for the same details on both versions
 
-### The Work
-Our team completed the project in [X] days, which included:
+1. Mark the door threshold, steps, drain covers and any existing downspouts.
+2. Note which edges meet the house, lawn and planting bed. Ask where water will go at each one.
+3. Request separate figures for demolition, new concrete, the finish and any work to restore the lawn or fence.
 
-1. **Preparation** - Proper site prep to ensure quality results
-2. **Execution** - Skilled craftsmanship using quality materials
-3. **Quality Control** - Multiple inspections throughout the process
-4. **Final Walkthrough** - Client sign-off before considering the job complete
-
-## The Results
-
-The client was thrilled with the outcome. Here's what they said:
-
-> "We couldn't be happier with the work. The team was professional, showed up on time, and the final result exceeded our expectations. We've already recommended them to our neighbors."
-
-### By the Numbers
-- Project completed on schedule
-- Zero callbacks or warranty issues
-- Client referred 2 additional customers
-
-## Ready for Your Project?
-
-If you're looking for reliable seattle concrete patio in Seattle, WA, we'd love to help. [Contact us](/contact) for a free estimate.
-
----
-
-*This case study represents a typical project. Your results may vary based on specific conditions and requirements.*
+Bring both sketches to a [patio estimate](/services/concrete-patios/). If the crew needs to enter through a side yard, add a [short access plan](/case-studies/concrete-contractor-seattle-case-study-results/).

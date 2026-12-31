@@ -44,13 +44,13 @@ const currentYear = new Date().getFullYear();
           <ul class="space-y-3">
             {southSeattle.map(n => (
               <li>
-                <a href={`/locations/${n.slug}`} class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors block">
+                <a href={`/locations/${n.slug}/`} class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors block">
                   {n.name}, WA
                 </a>
               </li>
             ))}
             <li class="pt-2">
-              <a href="/locations" class="text-sm font-black uppercase tracking-widest text-brand-secondary flex items-center gap-2 hover:gap-3 transition-all">
+              <a href="/locations/" class="text-sm font-black uppercase tracking-widest text-brand-secondary flex items-center gap-2 hover:gap-3 transition-all">
                 All Seattle Districts &rarr;
               </a>
             </li>
@@ -64,7 +64,7 @@ const currentYear = new Date().getFullYear();
         <ul class="space-y-3">
           {SERVICES.map(s => (
             <li>
-              <a href={`/services/${s.slug}`} class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors block">
+              <a href={`/services/${s.slug}/`} class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors block">
                 {s.name}
               </a>
             </li>
@@ -78,7 +78,7 @@ const currentYear = new Date().getFullYear();
         <ul class="space-y-3">
           {northSeattle.map(n => (
             <li>
-              <a href={`/locations/${n.slug}`} class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors block">
+              <a href={`/locations/${n.slug}/`} class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors block">
                 {n.name}, WA
               </a>
             </li>
@@ -91,18 +91,18 @@ const currentYear = new Date().getFullYear();
         <div>
           <h4 class="text-white font-black mb-8 uppercase tracking-widest text-xs">Quick Links</h4>
           <ul class="space-y-3">
-            <li><a href="/about" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">About Us</a></li>
-            <li><a href="/blog" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Latest News</a></li>
-            <li><a href="/case-studies" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Case Studies</a></li>
-            <li><a href="/contact" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Contact</a></li>
-            <li><a href="/press" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Press</a></li>
-            <li><a href="/privacy" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Privacy</a></li>
+            <li><a href="/about/" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">About Us</a></li>
+            <li><a href="/blog/" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Latest News</a></li>
+            <li><a href="/case-studies/" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Project Planning</a></li>
+            <li><a href="/contact/" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Contact</a></li>
+            <li><a href="/press/" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Press</a></li>
+            <li><a href="/privacy/" class="text-sm font-bold uppercase tracking-widest hover:text-brand-secondary transition-colors">Privacy</a></li>
           </ul>
         </div>
         <div class="bg-brand-primary/5 p-6 rounded-2xl border border-white/5">
           <p class="text-xs font-black uppercase tracking-widest text-brand-secondary mb-3">Call Our Team</p>
           <a href={`tel:${PHONE_NUMBER}`} class="text-xl font-black text-white hover:text-brand-secondary transition-colors">{PHONE_NUMBER}</a>
-          <p class="text-xs text-slate-500 font-bold uppercase tracking-widest mt-2">Mon-Sat: 7am - 6pm</p>
+          <p class="text-xs text-slate-500 font-bold uppercase tracking-widest mt-2">Mon–Sat 8am–5pm</p>
           <p class="text-sm text-slate-400 font-bold mt-4">{BUSINESS_ADDRESS}</p>
         </div>
       </div>
